@@ -1,3 +1,4 @@
+## SELECT Syntax
 ```sql
 SELECT
     select_expr [, select_expr ...]
