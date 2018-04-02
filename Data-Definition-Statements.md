@@ -7,20 +7,18 @@ create_definition:
     col_name column_definition
 
 column_definition:
-    data_type [enc_option] [NOT NULL | NULL] 
+    data_type [enc_option] [NOT NULL | NULL] [DEFAULT default_value] [AUTO_INCREMENT]
 
 data_type:
-    BIT[(length)]
-  | INT[(length)]
-  | DOUBLE[(length,decimals)]
-  | FLOAT[(length,decimals)]
-  | DECIMAL[(length[,decimals])]
-  | DATE
-  | TIMESTAMP
-  | DATETIME
+    INT[(length)]
+  | CHAR[(length)]
   | VARCHAR(length)
+  | TEXT[(length)]
+  | BINARY[(length)]
   | VARBINARY(length)
-  | TEXT
+  | DATETIME
+  | TIMESTAMP
+  | DOUBLE[(length,decimals)]
   | ENUM(value1,value2,value3,...)
 
 enc_option:
