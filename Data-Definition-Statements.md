@@ -8,7 +8,7 @@ create_definition:
     col_name column_definition
 
 column_definition:
-    data_type [enc_option] [NOT NULL | NULL] [DEFAULT default_value] [AUTO_INCREMENT]
+    data_type [enc_option] [NOT NULL | NULL] [DEFAULT default_value]
 
 data_type:
     INT[(length)]
