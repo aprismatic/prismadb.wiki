@@ -1,5 +1,5 @@
 ## CREATE TABLE Syntax
-```sql
+```
 CREATE TABLE tbl_name
     (create_definition,...)
 
