@@ -18,7 +18,7 @@ data_type:
   | VARBINARY(length)
   | DATETIME
   | TIMESTAMP
-  | DOUBLE[(length,decimals)]
+  | DOUBLE
   | ENUM(value1,value2,value3,...)
 
 enc_option:
