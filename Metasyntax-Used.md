@@ -5,3 +5,4 @@ The following metasyntax will be used throughout the entire Wiki:
 * `(` `)` : Parameters in supported SQL syntax, use it as it is displayed.
 * `[` `]` : SQL syntax in `[` `]` are optional.
 * `|` : OR operator, use only one of the SQL syntax displayed on either side of `|`.
+* `,...` : List of SQL syntax or values separated by a comma.
