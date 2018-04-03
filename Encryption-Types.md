@@ -2,7 +2,7 @@
     * Encrypt with Advanced Encryption Standard (AES).
     * Unsearchable.
 * `SEARCH`
-    * Encrypt with Advanced Encryption Standard (AES) with fingerprint.
+    * Encrypt with AES with fingerprint.
     * Searchable.
 * `INTEGER_ADDITION`
     * Encrypt with Paillier.
