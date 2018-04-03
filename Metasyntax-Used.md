@@ -4,4 +4,4 @@ The following metasyntax will be used throughout the entire Wiki:
 * `lowercase_text:` : Describes the extended SQL syntax.
 * `(` `)` : Parameters in supported SQL syntax, use it as it is displayed.
 * `[` `]` : SQL syntax in `[` `]` are optional.
-* `|` : Or operator, use only one of the SQL syntax displayed on either side of `|`.
+* `|` : OR operator, use only one of the SQL syntax displayed on either side of `|`.
