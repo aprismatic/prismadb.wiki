@@ -18,6 +18,7 @@ enc_option:
 * For more information on `data_type`, refer to [Data Types (MySQL)](Data-Types#mysql)
 * For more information on `default_value`, refer to [Language Structure - Literal Values (MySQL)](Language-Structure#mysql)
 * For more information on `enc_type`, refer to [Encryption Types](Encryption-Types)
+* If the optional `[FOR (enc_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 
 ### SQL Server
 ```
@@ -38,6 +39,7 @@ enc_option:
 * For more information on `data_type`, refer to [Data Types (SQL Server)](Data-Types#sql-server)
 * For more information on `default_value`, refer to [Language Structure - Literal Values (SQL Server)](Language-Structure#sql-server)
 * For more information on `enc_type`, refer to [Encryption Types](Encryption-Types)
+* If the optional `[FOR (enc_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 
 ## ALTER TABLE Syntax
 ```
