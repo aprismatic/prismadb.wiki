@@ -13,7 +13,10 @@ column_definition:
 enc_option:
     ENCRYPTED [FOR (enc_type,...)]
 ```
+* For more information on `tbl_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
+* For more information on `col_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `data_type`, refer to [Data Types (MySQL)](Data-Types#mysql)
+* For more information on `default_value`, refer to [Language Structure - Literal Values (MySQL)](Language-Structure#mysql)
 * For more information on `enc_type`, refer to [Encryption Types](Encryption-Types)
 
 ### SQL Server
@@ -30,7 +33,10 @@ column_definition:
 enc_option:
     ENCRYPTED [FOR (enc_type,...)]
 ```
+* For more information on `tbl_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
+* For more information on `col_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `data_type`, refer to [Data Types (SQL Server)](Data-Types#sql-server)
+* For more information on `default_value`, refer to [Language Structure - Literal Values (SQL Server)](Language-Structure#sql-server)
 * For more information on `enc_type`, refer to [Encryption Types](Encryption-Types)
 
 ## ALTER TABLE Syntax
