@@ -19,7 +19,7 @@ enc_type:
   | INTEGER_ADDITION
   | INTEGER_MULTIPLICATION
 ```
-* For more information on `data_type`, refer to [Data Types (MySQL)](https://github.com/PrismaDB/PrismaDB/wiki/2.-Data-Types#mysql)
+* For more information on `data_type`, refer to [Data Types (MySQL)](Data-Types#mysql)
 
 ### SQL Server
 ```
@@ -41,7 +41,7 @@ enc_type:
   | INTEGER_ADDITION
   | INTEGER_MULTIPLICATION
 ```
-* For more information on `data_type`, refer to [Data Types (SQL Server)](https://github.com/PrismaDB/PrismaDB/wiki/2.-Data-Types#sql-server)
+* For more information on `data_type`, refer to [Data Types (SQL Server)](Data-Types#sql-server)
 
 ## ALTER TABLE Syntax
 ```
