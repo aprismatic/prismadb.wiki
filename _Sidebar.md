@@ -1,4 +1,4 @@
-1. [Home]()
+1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
 1. [Metasyntax Used](Metasyntax-Used)
 1. [Language Structure](Language-Structure)
     1. [Literal Values](Language-Structure#literal-values)
