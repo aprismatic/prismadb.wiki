@@ -12,14 +12,9 @@ column_definition:
 
 enc_option:
     ENCRYPTED [FOR (enc_type,...)]
-
-enc_type:
-    STORE
-  | SEARCH
-  | INTEGER_ADDITION
-  | INTEGER_MULTIPLICATION
 ```
 * For more information on `data_type`, refer to [Data Types (MySQL)](Data-Types#mysql)
+* For more information on `enc_type`, refer to [Encryption Types](Encryption-Types)
 
 ### SQL Server
 ```
@@ -34,14 +29,9 @@ column_definition:
 
 enc_option:
     ENCRYPTED [FOR (enc_type,...)]
-
-enc_type:
-    STORE
-  | SEARCH
-  | INTEGER_ADDITION
-  | INTEGER_MULTIPLICATION
 ```
 * For more information on `data_type`, refer to [Data Types (SQL Server)](Data-Types#sql-server)
+* For more information on `enc_type`, refer to [Encryption Types](Encryption-Types)
 
 ## ALTER TABLE Syntax
 ```
