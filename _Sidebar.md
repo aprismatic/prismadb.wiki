@@ -7,5 +7,7 @@
 1. [Data Types](Data-Types)
 1. [Encryption Types](Encryption-Types)
 1. [Data Definition Statements](Data-Definition-Statements)
+    1. [CREATE TABLE Syntax](Data-Definition-Statements#create-table-syntax)
+    1. [ALTER TABLE Syntax](Data-Definition-Statements#alter-table-syntax)
 1. [Data Manipulation Statements](Data-Manipulation-Statements)
 
