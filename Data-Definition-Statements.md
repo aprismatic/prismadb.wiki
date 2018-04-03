@@ -10,18 +10,6 @@ create_definition:
 column_definition:
     data_type [enc_option] [NOT NULL | NULL] [DEFAULT default_value]
 
-data_type:
-    INT[(length)]
-  | CHAR[(length)]
-  | VARCHAR(length)
-  | TEXT[(length)]
-  | BINARY[(length)]
-  | VARBINARY(length)
-  | DATETIME
-  | TIMESTAMP
-  | DOUBLE
-  | ENUM(value1,value2,value3,...)
-
 enc_option:
     ENCRYPTED [FOR (enc_type,...)]
 
@@ -31,6 +19,7 @@ enc_type:
   | INTEGER_ADDITION
   | INTEGER_MULTIPLICATION
 ```
+* For more information on data_type, refer to [Data Types (MySQL)](https://github.com/PrismaDB/PrismaDB/wiki/Data-Types#mysql)
 
 ### SQL Server
 ```
@@ -43,19 +32,6 @@ create_definition:
 column_definition:
     data_type [enc_option] [NOT NULL | NULL] [DEFAULT default_value]
 
-data_type:
-    INT
-  | CHAR[(length)]
-  | VARCHAR[(length)]
-  | NCHAR[(length)]
-  | NVARCHAR[(length)]
-  | TEXT[(length)]
-  | BINARY[(length)]
-  | VARBINARY[(length)]
-  | UNIQUEIDENTIFIER
-  | DATETIME
-  | FLOAT[(length)]
-
 enc_option:
     ENCRYPTED [FOR (enc_type,...)]
 
@@ -65,6 +41,7 @@ enc_type:
   | INTEGER_ADDITION
   | INTEGER_MULTIPLICATION
 ```
+* For more information on data_type, refer to [Data Types (SQL Server)](https://github.com/PrismaDB/PrismaDB/wiki/Data-Types#sql-server)
 
 ## ALTER TABLE Syntax
 ```
