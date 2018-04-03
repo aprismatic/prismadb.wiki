@@ -47,3 +47,5 @@ ALTER TABLE tbl_name
 alter_specification:
     MODIFY COLUMN col_name column_definition
 ```
+* For more information on `col_name`, refer to [Language Structure - Schema Object Names](Language-Structure)
+* For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax](Data-Definition-Statements#create-table-syntax)
