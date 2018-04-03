@@ -1,4 +1,4 @@
-* Home
+* [Home]()
 * [Encryption Types](Encryption-Types)
 * [Language Structure](Language-Structure)
 * [Data Types](Data-Types)
