@@ -5,4 +5,4 @@ Encryption Type | Description
 `INTEGER_ADDITION` | Encrypt with Paillier.<br />Able to perform addition arithmetics.<br />Available only for the `INT` datatype.
 `INTEGER_MULTIPLICATION` | Encrypt with ElGamal.<br />Able to perform multiplicative arithmetics.<br />Available only for the `INT` datatype.
 
-A single column can be encrypted with multiple encryption types, or none. Columns encrypted with multiple encryption types will take up more space in the encrypted database. Columns without any encryption types are stored in plaintext.
+A single column can be encrypted with multiple encryption types, or none. Columns encrypted with multiple encryption types will take up more space in the encrypted database. Columns without any encryption types are stored as plaintext.
