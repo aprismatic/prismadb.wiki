@@ -46,15 +46,15 @@ column_definition:
 data_type:
     INT
   | CHAR[(length)]
-  | VARCHAR(length)
-  | NCHAR(length)
-  | NVARCHAR(length)
+  | VARCHAR[(length)]
+  | NCHAR[(length)]
+  | NVARCHAR[(length)]
   | TEXT[(length)]
   | BINARY[(length)]
-  | VARBINARY(length)
+  | VARBINARY[(length)]
   | UNIQUEIDENTIFIER
   | DATETIME
-  | FLOAT
+  | FLOAT[(length)]
 
 enc_option:
     ENCRYPTED [FOR (enc_type,...)]
@@ -66,3 +66,11 @@ enc_type:
   | INTEGER_MULTIPLICATION
 ```
 
+## ALTER TABLE Syntax
+```
+ALTER TABLE tbl_name
+    alter_specification
+
+alter_specification:
+    MODIFY COLUMN col_name column_definition
+```
