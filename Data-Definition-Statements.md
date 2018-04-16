@@ -16,7 +16,7 @@ enc_option:
 * For more information on `tbl_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `col_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `data_type`, refer to [Data Types (MySQL)](Data-Types#mysql)
-* For more information on `default_value`, refer to [Language Structure - Literal Values (MySQL)](Language-Structure#mysql)
+* `default_value` can be `CURRENT_TIMESTAMP`, or literal values defined at [Language Structure - Literal Values (MySQL)](Language-Structure#mysql)
 * For more information on `enc_type`, refer to [Encryption Types](Encryption-Types)
 * If the optional `[FOR (enc_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 
