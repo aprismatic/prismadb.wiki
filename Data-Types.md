@@ -20,7 +20,7 @@ Data Type | Description
 `VARCHAR[(length)]` | Variable length string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `NCHAR[(length)]` | Fixed length Unicode string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `NVARCHAR[(length)]` | Variable length Unicode string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
-`TEXT[(length)]` | Non-indexed / unsearchable variable length string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
+`TEXT` | Non-indexed / unsearchable variable length string.
 `BINARY[(length)]` | Fixed length binary string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `VARBINARY[(length)]` | Variable length binary string with optional maximum length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `UNIQUEIDENTIFIER` | GUID value.
