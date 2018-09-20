@@ -42,12 +42,21 @@ enc_option:
 * If the optional `[FOR (enc_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 
 ## ALTER TABLE Syntax
+### MySQL
 ```
 ALTER TABLE tbl_name
     alter_specification
 
 alter_specification:
     MODIFY COLUMN col_name column_definition
+```
+### SQL Server
+```
+ALTER TABLE tbl_name
+    alter_specification
+
+alter_specification:
+    ALTER COLUMN col_name column_definition
 ```
 * For more information on `col_name`, refer to [Language Structure - Schema Object Names](Language-Structure)
 * For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax](Data-Definition-Statements#create-table-syntax)
