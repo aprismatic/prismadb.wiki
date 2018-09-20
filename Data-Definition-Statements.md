@@ -50,6 +50,9 @@ ALTER TABLE tbl_name
 alter_specification:
     MODIFY COLUMN col_name column_definition
 ```
+* For more information on `col_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
+* For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax (MySQL)](Data-Definition-Statements#mysql)
+
 ### SQL Server
 ```
 ALTER TABLE tbl_name
@@ -58,5 +61,5 @@ ALTER TABLE tbl_name
 alter_specification:
     ALTER COLUMN col_name column_definition
 ```
-* For more information on `col_name`, refer to [Language Structure - Schema Object Names](Language-Structure)
-* For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax](Data-Definition-Statements#create-table-syntax)
+* For more information on `col_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
+* For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax (SQL Server)](Data-Definition-Statements#sql-server)
