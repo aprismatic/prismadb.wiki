@@ -10,4 +10,4 @@
     1. [CREATE TABLE Syntax](Data-Definition-Statements#create-table-syntax)
     1. [ALTER TABLE Syntax](Data-Definition-Statements#alter-table-syntax)
 1. [Data Manipulation Statements](Data-Manipulation-Statements)
-
+1. [Native Commands](Native-Commands.md)
