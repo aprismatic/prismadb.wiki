@@ -43,7 +43,7 @@ expression:
   | expression <= expression
   | expression !> expression
   | expression !< expression
-  | column [NOT] IN (literal_value[, literal_value ...])
+  | column [NOT] IN (literal_value,...)
   | column IS [NOT] NULL
   | expression AND expression
   | expression OR expression
