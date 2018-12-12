@@ -8,10 +8,13 @@ create_definition:
     column_name column_definition
 
 column_definition:
-    data_type [encryption_option] [NOT NULL | NULL] [DEFAULT default_value]
+    data_type [encryption_option] [NOT NULL | NULL] [default_increment_option]
 
 encryption_option:
     ENCRYPTED [FOR (encryption_type,...)]
+
+default_increment_option:
+    DEFAULT default_value | AUTO_INCREMENT PRIMARY KEY
 ```
 * For more information on `table_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `column_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
@@ -19,6 +22,8 @@ encryption_option:
 * `default_value` can be `CURRENT_TIMESTAMP`, or literal values defined at [Language Structure - Literal Values (MySQL)](Language-Structure#mysql)
 * For more information on `encryption_type`, refer to [Encryption Types](Encryption-Types)
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
+* Currently, `AUTO_INCREMENT` must be paired with  the `PRIMARY KEY` attribute, due to MySQL's restrictions on auto incrementing columns. Future releases will support key attributes to be defined separately.
+* Encryption of auto incrementing columns are not supported.
 
 ### SQL Server
 ```
@@ -29,10 +34,13 @@ create_definition:
     column_name column_definition
 
 column_definition:
-    data_type [encryption_option] [NOT NULL | NULL] [DEFAULT default_value]
+    data_type [encryption_option] [NOT NULL | NULL] [default_increment_option]
 
 encryption_option:
     ENCRYPTED [FOR (encryption_type,...)]
+
+default_increment_option:
+    DEFAULT default_value | IDENTITY(1,1)
 ```
 * For more information on `table_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `column_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
@@ -40,6 +48,8 @@ encryption_option:
 * For more information on `default_value`, refer to [Language Structure - Literal Values (SQL Server)](Language-Structure#sql-server)
 * For more information on `encryption_type`, refer to [Encryption Types](Encryption-Types)
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
+* Currently, only `IDENTITY(1,1)` (seed of 1, increment by 1) incrementing property is supported. Future releases will support customizable seed and increment values.
+* Encryption of auto incrementing columns are not supported.
 
 ## ALTER TABLE Syntax
 ### MySQL
