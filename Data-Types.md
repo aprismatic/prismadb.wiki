@@ -21,6 +21,9 @@ Data Type | Description
 Data Type | Description
 --- | ---
 `INT` | 4 bytes signed integer.
+`TINYINT` | 1 byte unsigned integer.
+`SMALLINT` | 2 bytes signed integer.
+`BIGINT` | 8 bytes signed integer.
 `CHAR[(length)]` | Fixed length string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `VARCHAR[(length)]` | Variable length string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `NCHAR[(length)]` | Fixed length Unicode string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
@@ -29,5 +32,6 @@ Data Type | Description
 `BINARY[(length)]` | Fixed length binary string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `VARBINARY[(length)]` | Variable length binary string with optional maximum length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `UNIQUEIDENTIFIER` | GUID value.
+`DATE` | Date value in `'YYYY-MM-DD'` format.
 `DATETIME` | Date and time values in `'YYYY-MM-DD HH:MM:SS'` format.
 `FLOAT` | Floating-point numeric value.
