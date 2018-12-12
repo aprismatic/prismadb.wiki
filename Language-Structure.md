@@ -28,24 +28,24 @@ Column | `col_name` or<br />`[col_name]` or<br />`tbl_name.col_name` or<br />`[t
 
 ## Expression Syntax
 ```
-expr:
+expression:
     column
   | literal_value
-  | expr + expr
-  | expr - expr
-  | expr * expr
-  | expr / expr
-  | expr = expr
-  | expr != expr
-  | expr > expr
-  | expr < expr
-  | expr >= expr
-  | expr <= expr
-  | expr !> expr
-  | expr !< expr
+  | expression + expression
+  | expression - expression
+  | expression * expression
+  | expression / expression
+  | expression = expression
+  | expression != expression
+  | expression > expression
+  | expression < expression
+  | expression >= expression
+  | expression <= expression
+  | expression !> expression
+  | expression !< expression
   | column [NOT] IN (literal_value,...)
   | column IS [NOT] NULL
-  | expr AND expr
-  | expr OR expr
-  | (expr)
+  | expression AND expression
+  | expression OR expression
+  | (expression)
 ```
