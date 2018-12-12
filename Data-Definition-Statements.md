@@ -52,7 +52,7 @@ default_increment_option:
 * Encryption of auto incrementing columns are not supported.
 
 ## ALTER TABLE Syntax
-`ALTER TABLE` queries are only supported for non-encrypted columns for security and access control reasons. To modify an encrypted column, use the ENCRYPT or DECRYPT native commands.
+ALTER TABLE queries are only supported for non-encrypted columns for security and access control reasons. To modify an encrypted column, use the Encrypt or Decrypt native commands.
 ### MySQL
 ```
 ALTER TABLE table_name
