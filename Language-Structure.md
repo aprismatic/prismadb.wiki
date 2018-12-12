@@ -17,14 +17,14 @@ Date & Time | `'YYYY-MM-DD HH:MM:SS'` or<br />`'YY-MM-DD HH:MM:SS'`
 ### MySQL
 Schema Object | Representation
 --- | ---
-Table | `tbl_name` or<br />`` `tbl_name` ``
-Column | `col_name` or<br />`` `col_name` `` or<br />`tbl_name.col_name` or<br />`` `tbl_name`.`col_name` ``
+Table | `table_name` or<br />`` `table_name` ``
+Column | `column_name` or<br />`` `column_name` `` or<br />`table_name.column_name` or<br />`` `table_name`.`column_name` ``
 
 ### SQL Server
 Schema Object | Representation
 --- | ---
-Table | `tbl_name` or<br />`[tbl_name]`
-Column | `col_name` or<br />`[col_name]` or<br />`tbl_name.col_name` or<br />`[tbl_name].[col_name]`
+Table | `table_name` or<br />`[table_name]`
+Column | `column_name` or<br />`[column_name]` or<br />`table_name.column_name` or<br />`[table_name].[column_name]`
 
 ## Expression Syntax
 ```
