@@ -2,14 +2,15 @@
 ### MySQL
 ```
 SELECT
-    [LIMIT count]
-    select_expr [, select_expr ...]
+    select_expression [, select_expression ...]
     [from_clause]
     [join_clause]
     [WHERE where_condition]
+    [GROUP BY column_name[, column_name ...]]
+    [LIMIT count]
     [order_clause]
 
-select_expr:
+select_expression:
     expression [[AS] alias]
 
 from_clause:
@@ -19,22 +20,22 @@ join_clause:
     [INNER [LEFT | RIGHT] | OUTER [LEFT | RIGHT] | CROSS] JOIN table_ref
 
 order_clause:
-    ORDER BY col_name [ASC | DESC] [, col_name [ASC | DESC] ...]
+    ORDER BY column_name [ASC | DESC] [, column_name [ASC | DESC] ...]
 
 table_ref:
-    tbl_name [[AS] alias]
+    table_name [[AS] alias]
 ```
 ### SQL Server
 ```
 SELECT
     [TOP count | TOP (count)]
-    select_expr [, select_expr ...]
+    select_expression [, select_expression ...]
     [from_clause]
     [join_clause]
     [WHERE where_condition]
     [order_clause]
 
-select_expr:
+select_expression:
     expression [[AS] alias]
 
 from_clause:
@@ -44,7 +45,7 @@ join_clause:
     [INNER [LEFT | RIGHT] | OUTER [LEFT | RIGHT] | CROSS] JOIN table_ref
 
 order_clause:
-    ORDER BY col_name [ASC | DESC] [, col_name [ASC | DESC] ...]
+    ORDER BY column_name [ASC | DESC] [, column_name [ASC | DESC] ...]
 
 table_ref:
     tbl_name [[AS] alias]
