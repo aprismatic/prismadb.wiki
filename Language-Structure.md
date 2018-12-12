@@ -32,7 +32,20 @@ expr:
     column
   | literal_value
   | expr + expr
+  | expr - expr
   | expr * expr
+  | expr / expr
   | expr = expr
+  | expr != expr
+  | expr > expr
+  | expr < expr
+  | expr >= expr
+  | expr <= expr
+  | expr !> expr
+  | expr !< expr
+  | column [NOT] IN (literal_value,...)
+  | column IS [NOT] NULL
+  | expr AND expr
+  | expr OR expr
   | (expr)
 ```
