@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
 1. [Metasyntax Used](Metasyntax-Used)
 1. [Language Structure](Language-Structure)
