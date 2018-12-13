@@ -6,9 +6,9 @@
     1. [Expression Syntax](Language-Structure#expression-syntax)
 1. [Data Types](Data-Types)
 1. [Encryption Schemes](Encryption-Schemes)
-1. [Data Definition Statements](Data-Definition-Statements)
-    1. [CREATE TABLE](Data-Definition-Statements#create-table)
-    1. [ALTER TABLE](Data-Definition-Statements#alter-table)
+1. Data Definition Statements
+    1. [CREATE TABLE](create-table)
+    1. [ALTER TABLE](alter-table)
 1. [Data Manipulation Statements](Data-Manipulation-Statements)
     1. [SELECT](Data-Manipulation-Statements#select)
 1. [Native Commands](Native-Commands)
