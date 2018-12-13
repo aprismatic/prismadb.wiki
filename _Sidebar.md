@@ -7,10 +7,10 @@
 1. [Data Types](Data-Types)
 1. [Encryption Schemes](Encryption-Schemes)
 1. Data Definition Statements
-    1. [CREATE TABLE](create-table)
-    1. [ALTER TABLE](alter-table)
+    1. [CREATE TABLE](CREATE-TABLE)
+    1. [ALTER TABLE](ALTER-TABLE)
 1. Data Manipulation Statements
-    1. [SELECT](select)
+    1. [SELECT](SELECT)
 1. [Native Commands](Native-Commands)
     1. [EXPORT SETTINGS](Native-Commands#export-settings)
     1. [UPDATE KEYS](Native-Commands#update-keys)
