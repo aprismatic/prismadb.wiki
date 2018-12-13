@@ -11,9 +11,9 @@
     1. [ALTER TABLE](ALTER-TABLE)
 1. Data Manipulation Statements
     1. [SELECT](SELECT)
+    1. [INSERT](INSERT)
     1. [UPDATE](UPDATE)
     1. [DELETE](DELETE)
-    1. [INSERT](INSERT)
 1. [Native Commands](Native-Commands)
     1. [EXPORT SETTINGS](Native-Commands#export-settings)
     1. [UPDATE KEYS](Native-Commands#update-keys)
