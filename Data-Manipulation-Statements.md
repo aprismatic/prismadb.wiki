@@ -26,6 +26,12 @@ order_column:
 table_reference:
     table [[AS] alias]
 ```
+* For more information on `expression`, refer to [Language Structure - Expression Syntax](Language-Structure#expression-syntax)
+* For more information on `table`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
+* `alias` follows the same syntax as `table` or `column`.
+* `count` is an integer literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
+
 ### SQL Server
 ```
 SELECT
@@ -53,3 +59,8 @@ order_column:
 table_reference:
     table [[AS] alias]
 ```
+* For more information on `expression`, refer to [Language Structure - Expression Syntax](Language-Structure#expression-syntax)
+* For more information on `table`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#sql-server-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#sql-server-1)
+* `alias` follows the same syntax as `table` or `column`.
+* `count` is an integer literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
