@@ -1,4 +1,4 @@
-The following metasyntax will be used throughout the entire Wiki:
+The following metasyntax will be used throughout the entire wiki:
 
 Metasyntax | Description
 --- | ---
