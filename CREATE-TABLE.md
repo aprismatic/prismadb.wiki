@@ -72,19 +72,19 @@ default_increment_option:
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
 #### Example
 ```
-CREATE TABLE table1
+CREATE TABLE Table1
 (
-    col1 INT IDENTITY(1,1),
-    col2 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
-    col3 INT,
-    col4 VARCHAR(100) ENCRYPTED FOR(STORE, SEARCH),
-    col5 UNIQUEIDENTIFIER ENCRYPTED
+    Col1 INT IDENTITY(1,1),
+    Col2 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
+    Col3 INT,
+    Col4 VARCHAR(100) ENCRYPTED FOR(STORE, SEARCH),
+    Col5 UNIQUEIDENTIFIER ENCRYPTED
 );
 
-CREATE TABLE [table1]
+CREATE TABLE [Table1]
 (
-    [col1] INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
-    [col2] TEXT ENCRYPTED FOR(STORE),
-    [col3] FLOAT DEFAULT 0.0
+    [Col1] INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
+    [Col2] TEXT ENCRYPTED FOR(STORE),
+    [Col3] FLOAT DEFAULT 0.0
 );
 ```
