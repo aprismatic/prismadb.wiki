@@ -14,7 +14,7 @@ Data Type | Description
 `DATETIME` | Date and time values in `'YYYY-MM-DD HH:MM:SS'` format.
 `TIMESTAMP` | Date and time values in `'YYYY-MM-DD HH:MM:SS'` format in UTC.
 `DOUBLE` | Floating-point numeric value.
-`ENUM(value1,value2,value3,...)` | String object with a corresponding numeric index.
+`ENUM(value,...)` | String object with a corresponding numeric index.
 `BLOB` | Non-indexed / unsearchable variable length binary data.
 
 ## SQL Server
