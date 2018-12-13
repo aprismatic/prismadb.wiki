@@ -9,7 +9,7 @@ alter_specification:
 ```
 * For more information on `table`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
-* For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax (MySQL)](Data-Definition-Statements#mysql)
+* For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE (MySQL)](CREATE-TABLE#mysql)
 
 ### SQL Server
 ```
@@ -21,4 +21,4 @@ alter_specification:
 ```
 * For more information on `table`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `column`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
-* For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax (SQL Server)](Data-Definition-Statements#sql-server)
+* For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE (SQL Server)](CREATE-TABLE#sql-server)
