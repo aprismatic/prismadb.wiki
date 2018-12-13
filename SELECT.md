@@ -80,3 +80,18 @@ table_reference:
 * For more information on `column`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * `alias` follows the same syntax as `table` or `column`.
 * `count` is an integer literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
+#### Example
+```
+SELECT t1.Col1, t1.Col2, t1.Col3 * t1.Col4 AS MUL, t2.Col2, t2.Col3
+    FROM  Table1 t1
+    JOIN  Table2 t2 ON t1.Col1 = t2.Col1
+    WHERE ( t1.Col3 = 1 ) OR ( t2.Col4 < 100 )
+    ORDER BY MUL, t1.Col1 DESC;
+
+SELECT [Col1], SUM(Col2)
+    FROM  [Table1]
+    GROUP BY [Col1];
+
+SELECT *
+    FROM  Table1, Table2;
+```
