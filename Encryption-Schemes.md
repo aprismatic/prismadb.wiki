@@ -1,0 +1,10 @@
+Encryption Scheme | Description
+--- | ---
+`STORE` | Encrypt with Advanced Encryption Standard (AES).<br />Unsearchable.<br />Available for all datatypes.<br />Stored as `column_name.Store.Enc` in the table.
+`SEARCH` | Encrypt with fingerprint.<br />Searchable, for exact match.<br />Available for all datatypes.<br />Stored as `column_name.Fingerprint` in the table.
+`ADDITION` | Encrypt with Paillier.<br />Unsearchable.<br />Able to perform addition and subtraction arithmetics.<br />Available only for numeric datatypes.<br />Stored as `column_name.Paillier.Enc` in the table.
+`MULTIPLICATION` | Encrypt with ElGamal.<br />Unsearchable.<br />Able to perform multiplication and division arithmetics.<br />Available only for numeric datatypes.<br />Stored as `column_name.ElGamal.Enc` in the table.
+`RANGE` | Encrypt with range fingerprint.<br />Searchable, for less than / greater than matches. Less / greater or equals to matches requires the `SEARCH` encryption type as well.<br />Available only for the `INT` datatype.<br />Stored as `column_name.Range` in the table.
+
+* A single column can be encrypted with multiple encryption schemes, or none. Columns encrypted with multiple encryption types will take up more space in the encrypted database. Columns without any encryption types are stored as plaintext.
+* If only `SEARCH` or/and `RANGE` encryption schemes are defined, the `STORE` encryption scheme will automatically be added as well.
