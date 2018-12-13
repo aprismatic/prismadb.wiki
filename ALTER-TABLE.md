@@ -10,6 +10,14 @@ alter_specification:
 * For more information on `table`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE (MySQL)](CREATE-TABLE#mysql)
+#### Example
+```
+ALTER TABLE table1 MODIFY COLUMN
+    col1 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH) NOT NULL;
+
+ALTER TABLE `table1` MODIFY COLUMN
+    `col1` INT NULL;
+```
 
 ### SQL Server
 ```
@@ -22,3 +30,11 @@ alter_specification:
 * For more information on `table`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `column`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE (SQL Server)](CREATE-TABLE#sql-server)
+#### Example
+```
+ALTER TABLE table1 ALTER COLUMN
+    col1 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH) NOT NULL;
+
+ALTER TABLE [table1] ALTER COLUMN
+    [col1] INT NULL;
+```
