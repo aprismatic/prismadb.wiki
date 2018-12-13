@@ -6,25 +6,25 @@ SELECT
     FROM table_reference,...
     [join_clause...]
     [WHERE where_condition]
-    [GROUP BY column_name,...]
+    [GROUP BY column,...]
     [LIMIT count]
     [ORDER BY order_column,...]
 
 select_expression:
     expression [[AS] alias]
-  | table_name.*
+  | table.*
 
 join_clause:
-    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_reference [ON column_name = column_name]
+    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_reference [ON column = column]
 
 where_condition:
     expression
 
 order_column:
-    column_name [ASC | DESC]
+    column [ASC | DESC]
 
 table_reference:
-    table_name [[AS] alias]
+    table [[AS] alias]
 ```
 ### SQL Server
 ```
@@ -34,22 +34,22 @@ SELECT
     FROM table_reference,...
     [join_clause...]
     [WHERE where_condition]
-    [GROUP BY column_name,...]
+    [GROUP BY column,...]
     [ORDER BY order_column,...]
 
 select_expression:
     expression [[AS] alias]
-  | table_name.*
+  | table.*
 
 join_clause:
-    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_reference [ON column_name = column_name]
+    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_reference [ON column = column]
 
 where_condition:
     expression
 
 order_column:
-    column_name [ASC | DESC]
+    column [ASC | DESC]
 
 table_reference:
-    table_name [[AS] alias]
+    table [[AS] alias]
 ```
