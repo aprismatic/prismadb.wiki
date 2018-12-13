@@ -1,4 +1,4 @@
-## CREATE TABLE Syntax
+## CREATE TABLE
 ### MySQL
 ```
 CREATE TABLE table_name
@@ -53,7 +53,7 @@ default_increment_option:
 * Encryption of auto incrementing columns are not supported.
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
 
-## ALTER TABLE Syntax
+## ALTER TABLE
 ALTER TABLE queries are only supported for non-encrypted columns for security and access control reasons. To modify an encrypted column, use the [ENCRYPT](Native-Commands#encrypt) or [DECRYPT](Native-Commands#decrypt) native commands.
 ### MySQL
 ```
