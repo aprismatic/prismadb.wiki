@@ -7,4 +7,5 @@ Encryption Scheme | Description
 `RANGE` | Encrypt with range fingerprint.<br />Searchable, for less than / greater than matches. Less / greater or equals to matches requires the `SEARCH` encryption type as well.<br />Available only for the `INT` datatype.<br />Stored as `column_name.Range` in the table.
 
 * A single column can be encrypted with multiple encryption schemes, or none. Columns encrypted with multiple encryption schemes will take up more space in the encrypted database. Columns without any encryption schemes are stored as plaintext.
+* Additional supporting columns will also be added for encrypted tables.
 * If only `SEARCH` or/and `RANGE` encryption schemes are defined, the `STORE` encryption scheme will automatically be added as well.
