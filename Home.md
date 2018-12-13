@@ -4,7 +4,7 @@ Supported SQL queries and commands are described in this wiki, together with its
 
 The current version of this wiki is compatible with version 0.2.8.171 of the core module.
 
-## Table of Contents
+## Contents
 1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
 1. [Metasyntax Used](Metasyntax-Used)
 1. [Language Structure](Language-Structure)
