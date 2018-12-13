@@ -11,7 +11,7 @@ where_condition:
 #### Examples
 ```
 DELETE FROM table1
-    WHERE ( col3 = 0 ) AND ( col4 = 'test' );
+    WHERE col3 IN ( 1, 5 );
 ```
 ```
 DELETE FROM `table1`;
@@ -30,7 +30,7 @@ where_condition:
 #### Examples
 ```
 DELETE FROM Table1
-    WHERE ( Col3 = 0 ) AND ( Col4 = 'test' );
+    WHERE Col3 IN ( 1, 5 );
 ```
 ```
 DELETE FROM [Table1];
