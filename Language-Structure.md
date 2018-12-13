@@ -33,6 +33,7 @@ Function | <code>function_name(* &#124; expression,...)</code> or<br /><code>[fu
 expression:
     column
   | literal_value
+  | function
   | expression + expression
   | expression - expression
   | expression * expression
