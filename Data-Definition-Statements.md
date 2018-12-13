@@ -24,6 +24,7 @@ default_increment_option:
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 * Currently, `AUTO_INCREMENT` must be paired with  the `PRIMARY KEY` attribute, due to MySQL's restrictions on auto incrementing columns. Future releases will support key attributes to be defined separately.
 * Encryption of auto incrementing columns are not supported.
+* If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
 
 ### SQL Server
 ```
@@ -50,6 +51,7 @@ default_increment_option:
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 * Currently, only `IDENTITY(1,1)` (seed of 1, increment by 1) incrementing property is supported. Future releases will support customizable seed and increment values.
 * Encryption of auto incrementing columns are not supported.
+* If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
 
 ## ALTER TABLE Syntax
 ALTER TABLE queries are only supported for non-encrypted columns for security and access control reasons. To modify an encrypted column, use the Encrypt or Decrypt native commands.
