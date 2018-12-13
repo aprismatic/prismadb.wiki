@@ -17,7 +17,7 @@ The database encryption keys will be regenerated and all columns in the database
 ```
 PRISMADB ENCRYPT column_name [FOR (encryption_type,...)]
 ```
-The specified column will be encrypted with the new encryption schemes, and any required supporting columns will be added as well.
+The specified column will be encrypted with the new encryption schemes, and any required supporting columns will be added.
 * For more information on `column_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1) or [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `encryption_type`, refer to [Encryption Schemes](Encryption-Schemes)
 * If the optional `[FOR (encryption_type,...)]` is omitted, the column will be encrypted with `STORE` by default.
@@ -26,7 +26,7 @@ The specified column will be encrypted with the new encryption schemes, and any 
 ```
 PRISMADB DECRYPT column_name
 ```
-The specified column will be decrypted and any supporting columns will be removed as well.
+The specified column will be decrypted and any supporting columns will be removed.
 * For more information on `column_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1) or [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 
 ## REGISTER USER (MySQL Only)
