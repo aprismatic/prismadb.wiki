@@ -24,7 +24,7 @@ default_increment_option:
 * Currently, `AUTO_INCREMENT` must be paired with  the `PRIMARY KEY` attribute, due to MySQL's restrictions on auto incrementing columns. Future releases will support key attributes to be defined separately.
 * Encryption of auto incrementing columns are not supported.
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
-#### Example
+#### Examples
 ```
 CREATE TABLE table1
 (
@@ -36,7 +36,8 @@ CREATE TABLE table1
     col6 DATETIME ENCRYPTED DEFAULT CURRENT_TIMESTAMP,
     col7 ENUM('abc', 'def', 'ghi') ENCRYPTED FOR(STORE, SEARCH)
 );
-
+```
+```
 CREATE TABLE `table1`
 (
     `col1` INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
@@ -71,7 +72,7 @@ default_increment_option:
 * Currently, only `IDENTITY(1,1)` (seed of 1, increment by 1) incrementing property is supported. Future releases will support customizable seed and increment values.
 * Encryption of auto incrementing columns are not supported.
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
-#### Example
+#### Examples
 ```
 CREATE TABLE Table1
 (
@@ -81,7 +82,8 @@ CREATE TABLE Table1
     Col4 VARCHAR(100) ENCRYPTED FOR(STORE, SEARCH),
     Col5 UNIQUEIDENTIFIER ENCRYPTED
 );
-
+```
+```
 CREATE TABLE [Table1]
 (
     [Col1] INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
