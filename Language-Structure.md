@@ -20,6 +20,7 @@ Schema Object | Representation
 Table | `table_name` or<br />`` `table_name` ``
 Column | `column_name` or<br />`` `column_name` `` or<br />`table_name.column_name` or<br />`` `table_name`.`column_name` ``
 Function | <code>function_name(* &#124; expression,...)</code> or<br /><code>&#96;function_name&#96;(* &#124; expression,...)</code>
+* For functions, only `SUM()` and `COUNT()` are supported over encrypted columns. The `ADDITION` encryption scheme is required for the usage of `SUM()`.
 
 ### SQL Server
 Schema Object | Representation
@@ -27,6 +28,7 @@ Schema Object | Representation
 Table | `table_name` or<br />`[table_name]`
 Column | `column_name` or<br />`[column_name]` or<br />`table_name.column_name` or<br />`[table_name].[column_name]`
 Function | <code>function_name(* &#124; expression,...)</code> or<br /><code>[function_name](* &#124; expression,...)</code>
+* For functions, only `SUM()` and `COUNT()` are supported over encrypted columns. The `ADDITION` encryption scheme is required for the usage of `SUM()`.
 
 ## Expression Syntax
 ```
