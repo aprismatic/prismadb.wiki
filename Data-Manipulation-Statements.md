@@ -14,7 +14,7 @@ select_expression:
     expression [[AS] alias]
 
 join_clause:
-    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS ] JOIN table_ref [ON column_name = column_name]
+    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_ref [ON column_name = column_name]
 
 order_column:
     column_name [ASC | DESC]
@@ -38,7 +38,7 @@ select_expression:
     expression [[AS] alias]
 
 join_clause:
-    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS ] JOIN table_ref [ON column_name = column_name]
+    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_ref [ON column_name = column_name]
 
 order_column:
     column_name [ASC | DESC]
