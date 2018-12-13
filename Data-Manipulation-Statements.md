@@ -3,7 +3,7 @@
 ```
 SELECT
     * | select_expression,...
-    FROM table_ref,...
+    FROM table_reference,...
     [join_clause...]
     [WHERE where_condition]
     [GROUP BY column_name,...]
@@ -15,7 +15,7 @@ select_expression:
   | table_name.*
 
 join_clause:
-    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_ref [ON column_name = column_name]
+    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_reference [ON column_name = column_name]
 
 where_condition:
     expression
@@ -23,7 +23,7 @@ where_condition:
 order_column:
     column_name [ASC | DESC]
 
-table_ref:
+table_reference:
     table_name [[AS] alias]
 ```
 ### SQL Server
@@ -31,7 +31,7 @@ table_ref:
 SELECT
     [TOP count | TOP (count)]
     * | select_expression,...
-    FROM table_ref,...
+    FROM table_reference,...
     [join_clause...]
     [WHERE where_condition]
     [GROUP BY column_name,...]
@@ -42,7 +42,7 @@ select_expression:
   | table_name.*
 
 join_clause:
-    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_ref [ON column_name = column_name]
+    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN table_reference [ON column_name = column_name]
 
 where_condition:
     expression
@@ -50,6 +50,6 @@ where_condition:
 order_column:
     column_name [ASC | DESC]
 
-table_ref:
+table_reference:
     table_name [[AS] alias]
 ```
