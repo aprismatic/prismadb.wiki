@@ -2,9 +2,13 @@
 ```
 UPDATE table SET
     assignment,...
+    [WHERE where_condition]
 
 assignment:
     column = expression
+
+where_condition:
+    expression
 ```
 * For more information on `table`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
@@ -24,9 +28,13 @@ UPDATE `table1`
 ```
 UPDATE table SET
     assignment,...
+    [WHERE where_condition]
 
 assignment:
     column = expression
+
+where_condition:
+    expression
 ```
 * For more information on `table`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `column`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
