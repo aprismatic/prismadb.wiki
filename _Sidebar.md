@@ -10,7 +10,7 @@
     1. [CREATE TABLE](Data-Definition-Statements#create-table)
     1. [ALTER TABLE](Data-Definition-Statements#alter-table)
 1. [Data Manipulation Statements](Data-Manipulation-Statements)
-    1. [SELECT] Data-Manipulation-Statements#select
+    1. [SELECT](Data-Manipulation-Statements#select)
 1. [Native Commands](Native-Commands)
     1. [EXPORT SETTINGS](Native-Commands#export-settings)
     1. [UPDATE KEYS](Native-Commands#update-keys)
