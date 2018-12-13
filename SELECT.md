@@ -31,6 +31,21 @@ table_reference:
 * For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * `alias` follows the same syntax as `table` or `column`.
 * `count` is an integer literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
+#### Example
+```
+SELECT t1.col1, t1.col2, t1.col3 * t1.col4 AS MUL, t2.col2, t2.col3
+    FROM  table1 t1
+    JOIN  table2 t2 ON t1.col1 = t2.col1
+    WHERE ( t1.col3 = 1 ) OR ( t2.col4 < 100 )
+    ORDER BY MUL, t1.col1 DESC;
+
+SELECT `col1`, SUM(col2)
+    FROM  `table1`
+    GROUP BY `col1`;
+
+SELECT *
+    FROM  table1, table2;
+```
 
 ### SQL Server
 ```
