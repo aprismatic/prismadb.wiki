@@ -31,7 +31,7 @@ table_reference:
 * For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * `alias` follows the same syntax as `table` or `column`.
 * `count` is an integer literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
-#### Example
+#### Examples
 ```
 SELECT t1.col1, t1.col2, t1.col3 * t1.col4 AS MUL, t2.col2, t2.col3
     FROM  table1 t1
@@ -80,7 +80,7 @@ table_reference:
 * For more information on `column`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * `alias` follows the same syntax as `table` or `column`.
 * `count` is an integer literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
-#### Example
+#### Examples
 ```
 SELECT t1.Col1, t1.Col2, t1.Col3 * t1.Col4 AS MUL, t2.Col2, t2.Col3
     FROM  Table1 t1
