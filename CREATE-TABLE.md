@@ -44,7 +44,7 @@ CREATE TABLE `table1`
     `col3` DOUBLE DEFAULT 0.0
 );
 ```
-
+---
 ### SQL Server
 ```
 CREATE TABLE table
