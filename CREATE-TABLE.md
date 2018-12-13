@@ -24,6 +24,25 @@ default_increment_option:
 * Currently, `AUTO_INCREMENT` must be paired with  the `PRIMARY KEY` attribute, due to MySQL's restrictions on auto incrementing columns. Future releases will support key attributes to be defined separately.
 * Encryption of auto incrementing columns are not supported.
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
+#### Example
+```
+CREATE TABLE table1
+(
+    col1 INT AUTO_INCREMENT PRIMARY KEY,
+    col2 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
+    col3 INT,
+    col4 VARCHAR(100) ENCRYPTED FOR(STORE, SEARCH),
+    col5 VARCHAR(100) ENCRYPTED,
+    col6 DATETIME ENCRYPTED DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE `table1`
+(
+    `col1` INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
+    `col2` TEXT ENCRYPTED FOR(STORE),
+    `col3` DOUBLE DEFAULT 0.0
+);
+```
 
 ### SQL Server
 ```
@@ -51,3 +70,21 @@ default_increment_option:
 * Currently, only `IDENTITY(1,1)` (seed of 1, increment by 1) incrementing property is supported. Future releases will support customizable seed and increment values.
 * Encryption of auto incrementing columns are not supported.
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
+#### Example
+```
+CREATE TABLE table1
+(
+    col1 INT IDENTITY(1,1),
+    col2 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
+    col3 INT,
+    col4 VARCHAR(100) ENCRYPTED FOR(STORE, SEARCH),
+    col5 UNIQUEIDENTIFIER ENCRYPTED
+);
+
+CREATE TABLE [table1]
+(
+    [col1] INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
+    [col2] TEXT ENCRYPTED FOR(STORE),
+    [col3] FLOAT DEFAULT 0.0
+);
+```
