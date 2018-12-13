@@ -1,4 +1,4 @@
-ALTER TABLE queries are only supported for non-encrypted columns for security and access control reasons. To modify an encrypted column, use the [Native Commands - ENCRYPT](Native-Commands#encrypt) or [Native Commands - DECRYPT](Native-Commands#decrypt) commands.
+ALTER TABLE queries are only supported for non-encrypted columns and nullability for encrypted columns, for security and access control reasons. To modify the encryption scheme of a column, use the [Native Commands - ENCRYPT](Native-Commands#encrypt) or [Native Commands - DECRYPT](Native-Commands#decrypt) commands.
 ### MySQL
 ```
 ALTER TABLE table
