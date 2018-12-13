@@ -1,4 +1,4 @@
-## SELECT Syntax
+## SELECT
 ### MySQL
 ```
 SELECT
