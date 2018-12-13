@@ -38,11 +38,13 @@ SELECT t1.col1, t1.col2, t1.col3 * t1.col4 AS MUL, t2.col2, t2.col3
     JOIN  table2 t2 ON t1.col1 = t2.col1
     WHERE ( t1.col3 = 1 ) OR ( t2.col4 < 100 )
     ORDER BY MUL, t1.col1 DESC;
-
+```
+```
 SELECT `col1`, SUM(col2)
     FROM  `table1`
     GROUP BY `col1`;
-
+```
+```
 SELECT *
     FROM  table1, table2;
 ```
@@ -87,11 +89,13 @@ SELECT t1.Col1, t1.Col2, t1.Col3 * t1.Col4 AS MUL, t2.Col2, t2.Col3
     JOIN  Table2 t2 ON t1.Col1 = t2.Col1
     WHERE ( t1.Col3 = 1 ) OR ( t2.Col4 < 100 )
     ORDER BY MUL, t1.Col1 DESC;
-
+```
+```
 SELECT [Col1], SUM(Col2)
     FROM  [Table1]
     GROUP BY [Col1];
-
+```
+```
 SELECT *
     FROM  Table1, Table2;
 ```
