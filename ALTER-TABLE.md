@@ -32,9 +32,9 @@ alter_specification:
 * For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE (SQL Server)](CREATE-TABLE#sql-server)
 #### Example
 ```
-ALTER TABLE table1 ALTER COLUMN
-    col1 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH) NOT NULL;
+ALTER TABLE Table1 ALTER COLUMN
+    Col1 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH) NOT NULL;
 
-ALTER TABLE [table1] ALTER COLUMN
-    [col1] INT NULL;
+ALTER TABLE [Table1] ALTER COLUMN
+    [Col1] INT NULL;
 ```
