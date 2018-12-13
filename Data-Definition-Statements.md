@@ -1,11 +1,11 @@
 ## CREATE TABLE
 ### MySQL
 ```
-CREATE TABLE table_name
+CREATE TABLE table
     (create_definition,...)
 
 create_definition:
-    column_name column_definition
+    column column_definition
 
 column_definition:
     data_type [encryption_option] [NOT NULL | NULL] [default_increment_option]
@@ -16,8 +16,8 @@ encryption_option:
 default_increment_option:
     DEFAULT default_value | AUTO_INCREMENT PRIMARY KEY
 ```
-* For more information on `table_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
-* For more information on `column_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
+* For more information on `table`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `data_type`, refer to [Data Types (MySQL)](Data-Types#mysql)
 * `default_value` can be `CURRENT_TIMESTAMP`, or literal values defined at [Language Structure - Literal Values (MySQL)](Language-Structure#mysql)
 * For more information on `encryption_type`, refer to [Encryption Schemes](Encryption-Schemes)
@@ -28,11 +28,11 @@ default_increment_option:
 
 ### SQL Server
 ```
-CREATE TABLE table_name
+CREATE TABLE table
     (create_definition,...)
 
 create_definition:
-    column_name column_definition
+    column column_definition
 
 column_definition:
     data_type [encryption_option] [NOT NULL | NULL] [default_increment_option]
@@ -43,8 +43,8 @@ encryption_option:
 default_increment_option:
     DEFAULT default_value | IDENTITY(1,1)
 ```
-* For more information on `table_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
-* For more information on `column_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
+* For more information on `table`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `data_type`, refer to [Data Types (SQL Server)](Data-Types#sql-server)
 * For more information on `default_value`, refer to [Language Structure - Literal Values (SQL Server)](Language-Structure#sql-server)
 * For more information on `encryption_type`, refer to [Encryption Schemes](Encryption-Schemes)
@@ -57,24 +57,24 @@ default_increment_option:
 ALTER TABLE queries are only supported for non-encrypted columns for security and access control reasons. To modify an encrypted column, use the [ENCRYPT](Native-Commands#encrypt) or [DECRYPT](Native-Commands#decrypt) native commands.
 ### MySQL
 ```
-ALTER TABLE table_name
+ALTER TABLE table
     alter_specification
 
 alter_specification:
-    MODIFY COLUMN column_name column_definition
+    MODIFY COLUMN column column_definition
 ```
-* For more information on `table_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
-* For more information on `column_name`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
+* For more information on `table`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax (MySQL)](Data-Definition-Statements#mysql)
 
 ### SQL Server
 ```
-ALTER TABLE table_name
+ALTER TABLE table
     alter_specification
 
 alter_specification:
-    ALTER COLUMN column_name column_definition
+    ALTER COLUMN column column_definition
 ```
-* For more information on `table_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
-* For more information on `column_name`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
+* For more information on `table`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE Syntax (SQL Server)](Data-Definition-Statements#sql-server)
