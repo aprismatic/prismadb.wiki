@@ -54,7 +54,7 @@ default_increment_option:
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
 
 ## ALTER TABLE
-ALTER TABLE queries are only supported for non-encrypted columns for security and access control reasons. To modify an encrypted column, use the [ENCRYPT](Native-Commands#encrypt) or [DECRYPT](Native-Commands#decrypt) native commands.
+ALTER TABLE queries are only supported for non-encrypted columns for security and access control reasons. To modify an encrypted column, use the [Native Commands - ENCRYPT](Native-Commands#encrypt) or [Native Commands - DECRYPT](Native-Commands#decrypt) native commands.
 ### MySQL
 ```
 ALTER TABLE table
