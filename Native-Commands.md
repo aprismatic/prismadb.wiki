@@ -6,7 +6,7 @@ PRISMADB EXPORT SETTINGS TO file_uri
 ```
 The database schema and encryption keys will be saved to the specified `file_uri`.
 * `file_uri` is a string literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
-#### Example
+#### Examples
 ```
 PRISMADB EXPORT SETTINGS TO '/home/user/settings.json';
 ```
@@ -16,7 +16,7 @@ PRISMADB EXPORT SETTINGS TO '/home/user/settings.json';
 PRISMADB UPDATE KEYS
 ```
 The database encryption keys will be regenerated and all columns in the database will be re-encrypted using the new keys.
-#### Example
+#### Examples
 ```
 PRISMADB UPDATE KEYS;
 ```
@@ -29,7 +29,7 @@ The specified column will be encrypted with the new encryption schemes, and any 
 * For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1) or [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
 * For more information on `encryption_type`, refer to [Encryption Schemes](Encryption-Schemes)
 * If the optional `[FOR (encryption_type,...)]` is omitted, the column will be encrypted with `STORE` by default.
-#### Example
+#### Examples
 ```
 PRISMADB ENCRYPT Product.Price;
 PRISMADB ENCRYPT Product.Price FOR (SEARCH, ADDITION);
@@ -41,7 +41,7 @@ PRISMADB DECRYPT column
 ```
 The specified column will be decrypted and any supporting columns will be removed.
 * For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1) or [Language Structure - Schema Object Names (SQL Server)](Language-Structure#sql-server-1)
-#### Example
+#### Examples
 ```
 PRISMADB DECRYPT Product.Price;
 ```
@@ -52,7 +52,7 @@ PRISMADB REGISTER USER userid PASS password
 ```
 The specified user credentials will be stored in the proxy for authentication with both the client and server. This is required as credentials from MySQL clients are hashed.
 * `userid` and `password` are string literal values. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
-#### Example
+#### Examples
 ```
 PRISMADB REGISTER USER 'root' PASS 'qwerty123';
 ```
