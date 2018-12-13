@@ -1,4 +1,3 @@
-## SELECT
 ### MySQL
 ```
 SELECT
