@@ -11,3 +11,8 @@
     1. [ALTER TABLE Syntax](Data-Definition-Statements#alter-table-syntax)
 1. [Data Manipulation Statements](Data-Manipulation-Statements)
 1. [Native Commands](Native-Commands)
+    1. [EXPORT SETTINGS](Native-Commands#export-settings)
+    1. [UPDATE KEYS](Native-Commands#update-keys)
+    1. [ENCRYPT](Native-Commands#encrypt)
+    1. [DECRYPT](Native-Commands#decrypt)
+    1. [REGISTER USER](Native-Commands#register-user-mysql-only)
