@@ -18,7 +18,7 @@ ALTER TABLE table1 MODIFY COLUMN
 ALTER TABLE `table1` MODIFY COLUMN
     `col1` INT NULL;
 ```
-
+---
 ### SQL Server
 ```
 ALTER TABLE table
