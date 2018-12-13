@@ -46,7 +46,7 @@ SELECT `col1`, SUM(col2)
 SELECT *
     FROM  table1, table2;
 ```
-
+---
 ### SQL Server
 ```
 SELECT
