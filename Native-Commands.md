@@ -12,6 +12,7 @@ PRISMADB EXPORT SETTINGS TO '/home/user/settings.json';
 ```
 
 ## UPDATE KEYS
+> Coming soon
 ```
 PRISMADB UPDATE KEYS
 ```
