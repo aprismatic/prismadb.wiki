@@ -35,3 +35,5 @@ Data Type | Description
 `DATE` | Date value in `'YYYY-MM-DD'` format.
 `DATETIME` | Date and time values in `'YYYY-MM-DD HH:MM:SS'` format.
 `FLOAT` | Floating-point numeric value.
+
+* `length` values for SQL Server datatypes can also be defined as `MAX`.
