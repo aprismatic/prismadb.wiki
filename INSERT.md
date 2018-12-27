@@ -1,6 +1,6 @@
 ### MySQL
 ```
-INSERT [INTO] table
+INSERT INTO table
     (column,...)
     VALUES
     value-list,...
@@ -13,7 +13,7 @@ value-list:
 * For more information on `expression`, refer to [Language Structure - Expression Syntax](Language-Structure#expression-syntax)
 #### Examples
 ```
-INSERT table1 (col1, col2, col3, col4)
+INSERT INTO table1 (col1, col2, col3, col4)
     VALUES ( 1,  2.7, 'Hello',  '2017-01-01 01:02:03'),
            (12,  0.0, 'Test',   '2015-02-10 01:02:03'),
            ( 0, -123, 'qwerty', '2017-01-01 01:02:03');
