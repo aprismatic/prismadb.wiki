@@ -50,6 +50,7 @@ expression:
   | expression !< expression
   | column [NOT] IN (literal_value,...)
   | column IS [NOT] NULL
+  | column [NOT] LIKE string_value
   | expression AND expression
   | expression OR expression
   | (expression)
