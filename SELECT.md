@@ -6,8 +6,8 @@ SELECT
     [join_clause...]
     [WHERE where_condition]
     [GROUP BY column,...]
-    [LIMIT count]
     [ORDER BY order_column,...]
+    [LIMIT count]
 
 select_expression:
     expression [[AS] alias]
