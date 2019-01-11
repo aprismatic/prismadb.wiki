@@ -1,3 +1,5 @@
+These quickstart samples are only relevant if you are using Prisma/DB libraries instead of the Prisma/DB proxy.
+
 ### Non-Query Execution 
 ```csharp
 PrismaSqlConnection conn = new PrismaSqlConnection(connectionString);
