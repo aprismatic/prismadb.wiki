@@ -102,7 +102,7 @@ If an configuration option is present in multiple locations, they will be loaded
 For the JSON settings file, it should be named as `settings.json` and placed in the root folder of the proxy application folder.
 
 ### MySQL
-CLI | JSON/Env Variable | Description | Required | Default
+CLI Option | JSON/Env Variable | Description | Required | Default
 --- | --- | --- | --- | ---
 `-s` | `ServerAddress` | Network address of the MySQL. | Yes |
 `-t` | `ServerPort` | TCP port, on which the MySQL listens. | No | `3306`
@@ -115,7 +115,7 @@ CLI | JSON/Env Variable | Description | Required | Default
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `root`
 
 ### SQL Server
-CLI | JSON/Env Variable | Description | Required | Default
+CLI Option | JSON/Env Variable | Description | Required | Default
 --- | --- | --- | --- | ---
 `-s` | `DataSource` | Network address (with port / instance) of the SQL Server. | Yes |
 `-d` | `InitialCatalog` | Name of the database to use. | Yes |
