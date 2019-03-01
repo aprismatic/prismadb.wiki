@@ -11,6 +11,9 @@ If an configuration option is present in multiple locations, they will be loaded
 Connect to database at example.com:3306 :
 > dotnet PrismaDB-Proxy-MySQL.dll -l 4000 -s example.com -t 3306 -d MyTestDB -u root -p PasswordFor_root
 
+Docker:
+> docker run -p 4000:4000 -e ListenPort=4000 -e ServerAddress=127.0.0.1 -e ServerPort=3306 -e Database=MyTestDB aprismatic.azurecr.io/prismadb-proxy-mysql:alpine
+
 
 Command line arguments:
 
@@ -52,12 +55,14 @@ Other arguments:
 
 
 ### SQL Server
-  Connect to named instance 127.0.0.1\MSSQLInstance :
+Connect to named instance 127.0.0.1\MSSQLInstance :
 > dotnet PrismaDB-Proxy-MSSQL.dll -l 4000 -s 127.0.0.1\MSSQLInstance -d MyTestDB -u sa -p PasswordFor_sa
 
-  Connect to database at example.com:1433 :
+Connect to database at example.com:1433 :
 > dotnet PrismaDB-Proxy-MSSQL.dll -l 4000 -s example.com,1433 -d MyTestDB -u sa -p PasswordFor_sa
 
+Docker:
+> docker run -p 4000:4000 -e ListenPort=4000 -e DataSource=127.0.0.1,1433 -e InitialCatalog=MyTestDB aprismatic.azurecr.io/prismadb-proxy-mssql:alpine
 
 Command line arguments:
 
