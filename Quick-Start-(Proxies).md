@@ -1,7 +1,7 @@
 ## Program Configuration
 The Prisma/DB proxies can be started with the configuration either set in command-line, a JSON file or as environment variables.
 
-If a configuration option is present in multiple locations, they will be loading in the following order, with the next location overwriting the previous configuration set:
+If an configuration option is present in multiple locations, they will be loaded in the following order, with the next location overwriting the previous configuration set:
 
 1. JSON file
 1. Environment variables
