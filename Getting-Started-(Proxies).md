@@ -197,7 +197,7 @@ HeidiSQL | https://www.heidisql.com/ | No
 
 ## Docker Images
 ### MySQL
-Image: `aprismatic.azurecr.io/prismadb-proxy-mysql`
+Repository: `aprismatic.azurecr.io/prismadb-proxy-mysql`
 
 Tag | Description
 --- | ---
@@ -209,7 +209,7 @@ Tag | Description
 `debug` | Same as `alpine-debug`
 
 ### SQL Server
-Image: `aprismatic.azurecr.io/prismadb-proxy-mssql`
+Repository: `aprismatic.azurecr.io/prismadb-proxy-mssql`
 
 Tag | Description
 --- | ---
@@ -222,32 +222,32 @@ Tag | Description
 
 ### Supporting Images
 #### MySQL Server Image
-Image: `bazzilic/prismadb-mysql`
+Repository: `bazzilic/prismadb-mysql`
 
 Tag | Description
 --- | ---
 `latest` | Linux MySQL Server with UDFs necessary for homomorphic operations
 
 #### SQL Server Images
-Image: `aprismatic/mssql-server-linux-fulltext`
+Repository: `aprismatic/mssql-server-linux-fulltext`
 
 Tag | Description
 --- | ---
 `latest` | Linux SQL Server with full-text search installed necessary for `WILDCARD` encryption
 
-Image: `aprismatic/mssql-server-windows-developer-fulltext`
+Repository: `aprismatic/mssql-server-windows-developer-fulltext`
 
 Tag | Description
 --- | ---
 `latest` | Windows SQL Server with full-text search installed necessary for `WILDCARD` encryption
 
-Image: `mcr.microsoft.com/mssql/server`
+Repository: `mcr.microsoft.com/mssql/server`
 
 Tag | Description
 --- | ---
 `latest` | Official image for Microsoft SQL Server on Linux for Docker Engine<br>Only use this if `WILDCARD` encryption will not be used in the deployment
 
-Image: `microsoft/mssql-server-windows-developer`
+Repository: `microsoft/mssql-server-windows-developer`
 
 Tag | Description
 --- | ---
