@@ -221,7 +221,7 @@ Tag | Description
 `debug` | Same as `alpine-debug`
 
 ### Supporting Images
-#### MySQL Server Image
+#### MySQL Server Images
 Repository: `bazzilic/prismadb-mysql`
 
 Tag | Description
