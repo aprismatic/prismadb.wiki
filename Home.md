@@ -24,8 +24,8 @@ The current version of this wiki is compatible with version 0.2.8.171 of the cor
     1. [CREATE TABLE](CREATE-TABLE)
     1. [ALTER TABLE](ALTER-TABLE)
     1. [DROP TABLE](DROP-TABLE)
-    1. [SHOW TABLES](SHOW#SHOW-TABLES)
-    1. [SHOW COLUMNS](SHOW#SHOW-COLUMNS)
+    1. [SHOW TABLES](SHOW-TABLES)
+    1. [SHOW COLUMNS](SHOW-COLUMNS)
 1. Data Manipulation Statements
     1. [SELECT](SELECT)
     1. [INSERT](INSERT)
