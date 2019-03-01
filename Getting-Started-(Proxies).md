@@ -89,6 +89,8 @@ If you encounter a problem with your queries, please head to the Issues section 
 
 Connect to the database server directly (`localhost,1433`) using any database management tool (HeidiSQL, MySQL Workbench, etc.) and you would be able to see the partially encrypted database as it is stored on the server, with the data in selected columns being encrypted.
 
+For more sample Docker scripts: [Sample Docker Scripts](Getting-Started-(Proxies)#sample-docker-scripts)
+
 
 ## Configuration Options
 The Prisma/DB proxies can be started with the configuration either set in command-line, a JSON file or as environment variables.
