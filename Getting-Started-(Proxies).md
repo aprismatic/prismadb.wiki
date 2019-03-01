@@ -165,6 +165,7 @@ HeidiSQL | https://www.heidisql.com/ | No
 ## Docker Images
 ### MySQL
 Image: `aprismatic.azurecr.io/prismadb-proxy-mysql`
+
 Tag | Description
 --- | ---
 `alpine` | Linux Alpine build
@@ -176,6 +177,7 @@ Tag | Description
 
 ### SQL Server
 Image: `aprismatic.azurecr.io/prismadb-proxy-mssql`
+
 Tag | Description
 --- | ---
 `alpine` | Linux Alpine build
@@ -188,16 +190,20 @@ Tag | Description
 ### Supporting Images
 #### MySQL Server Image
 Image: `bazzilic/prismadb-mysql`
+
 Tag | Description
 --- | ---
 `latest` | Linux MySQL Server with UDFs necessary for homomorphic operations
 
 #### SQL Server Images
 Image: `aprismatic/mssql-server-linux-fulltext`
+
 Tag | Description
 --- | ---
 `latest` | Linux SQL Server with full-text search installed necessary for `WILDCARD` encryption
+
 Image: `aprismatic/mssql-server-windows-developer-fulltext`
+
 Tag | Description
 --- | ---
 `latest` | Windows SQL Server with full-text search installed necessary for `WILDCARD` encryption
