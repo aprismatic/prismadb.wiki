@@ -6,7 +6,7 @@ Install Docker by following the instructions at https://docs.docker.com/install/
 > Windows only: After the installation is finished, make sure that Docker is switched to Linux containers. It could be done by right-clicking the Docker icon in the taskbar and choosing the respective menu item.
 
 
-### 2. Pull the latest database server image that supports Prisma/DB
+### 2. Pull the Latest Database Server Image That Supports Prisma/DB
 Pull the Linux SQL Server with full-text search installed:
 ```PowerShell
 docker pull aprismatic/mssql-server-linux-fulltext:latest
@@ -14,7 +14,7 @@ docker pull aprismatic/mssql-server-linux-fulltext:latest
 For a full list of supporting database server images, refer to [Supporting Images](Getting-Started-(Proxies)#supporting-images)
 
 
-### 3. Pull / load the latest Prisma/DB proxy image
+### 3. Pull / Load the Latest Prisma/DB Proxy Image
 #### IF you are provided with docker image in a tarball (`.tar`)
 Load the tarball into Docker:
 ```PowerShell
@@ -24,18 +24,19 @@ docker load -i /path/to/image-tarball.tar
 Login to the registry with the provided credentials, and pull the latest Linux Alpine build with query & response console output:
 ```PowerShell
 docker login aprismatic.azurecr.io -u <username> -p <password>
+
 docker pull aprismatic.azurecr.io/prismadb-proxy-mssql:alpine-debug
 ```
 For a full list of Prisma/DB proxy images, refer to [Docker Images](Getting-Started-(Proxies)#docker-images)
 
 
-### 4. Launch the database server container
+### 4. Launch the Database Server Container
 And set the password for `sa` to `saPwd123`:
 ```PowerShell
 docker run -d --rm --name prismadb-db -p 1433:1433 -e SA_PASSWORD=saPwd123 -e ACCEPT_EULA=Y aprismatic/mssql-server-linux-fulltext
 ```
 
-### 5. Launch the Prisma/DB proxy container
+### 5. Launch the Prisma/DB Proxy Container
 And link it to the database container:
 ```PowerShell
 docker run --rm --name prismadb-proxy -p 4000:4000 --link=prismadb-db -e ListenPort=4000 -e DataSource=prismadb-db,1433 -e InitialCatalog=testdb aprismatic.azurecr.io/prismadb-proxy-mssql:alpine-debug
@@ -43,11 +44,11 @@ docker run --rm --name prismadb-proxy -p 4000:4000 --link=prismadb-db -e ListenP
 This command sets the environment variables of the docker container for use with the proxy. For a full list of environment variables, refer to [Configuration Options](Getting-Started-(Proxies)#configuration-options)
 
 
-### 6. Obtain SQL client to connect to the database through the Prisma/DB Proxy
+### 6. Obtain SQL Client to Connect to the Database Through the Prisma/DB Proxy
 We recommend `sqlcmd` for SQL Server, available at `https://docs.microsoft.com/en-us/sql/tools/sqlcmd-utility`. For a full list of supported clients, refer to [Supported Clients](Getting-Started-(Proxies)#supported-clients)
 
 
-### 7. Try out the encrypted database
+### 7. Try out the Encrypted Database
 
 Login to the proxy using the following parameters:
 
@@ -86,7 +87,7 @@ Please note that Prisma/DB currently supports only a subset of the full SQL.
 We are constantly working to support more.
 If you encounter a problem with your queries, please head to the Issues section and let us know!
 
-Connect to the database server directly (it's at `localhost:3306`) using any database management tool (HeidiSQL, MySQL Workbench, etc.) and you would be able to see the partially encrypted database as it is stored on the server, with the data in selected columns being encrypted.
+Connect to the database server directly (`localhost:3306`) using any database management tool (HeidiSQL, MySQL Workbench, etc.) and you would be able to see the partially encrypted database as it is stored on the server, with the data in selected columns being encrypted.
 
 
 ## Configuration Options
@@ -101,44 +102,76 @@ If an configuration option is present in multiple locations, they will be loaded
 For the JSON settings file, it should be named as `settings.json` and placed in the root folder of the proxy application folder.
 
 ### MySQL
-CLI Option | CLI Alt | JSON/Env Variable | Description | Required | Default
+CLI | JSON/Env Variable | Description | Required | Default
 --- | --- | --- | --- | --- | ---
-`--ServerAddress` | `-s` | `ServerAddress` | Network address of the MySQL. | Yes |
-`--ServerPort` | `-t` | `ServerPort` | TCP port, on which the MySQL listens. | No | `3306`
-`--Database` | `-d` | `Database` | Name of the database to use. | No |
-`--UserId` | `-u` | `UserId` | Username to authenticate the session with the database server. | No | `root`
-`--Password` | `-p` | `Password` | Password that matches the username. | No |
-`--ListenPort` | `-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `3306`
-`--ListenAddress` | `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
-`--DatabaseSettings` | `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
-`--AdminUserId` | `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `root`
-`--Help` | `-?` | | Displays help text. | |
-#### CLI Examples
-```PowerShell
-dotnet PrismaDB-Proxy-MySQL.dll -l 4000 -s example.com -t 3306 -d MyTestDB
-```
-
+`-s` | `ServerAddress` | Network address of the MySQL. | Yes |
+`-t` | `ServerPort` | TCP port, on which the MySQL listens. | No | `3306`
+`-d` | `Database` | Name of the database to use. | No |
+`-u` | `UserId` | Username to authenticate the session with the database server. | No | `root`
+`-p` | `Password` | Password that matches the username. | No |
+`-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `3306`
+`-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
+`-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
+`-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `root`
 
 ### SQL Server
-CLI Option | CLI Alt | JSON/Env Variable | Description | Required | Default
---- | --- | --- | --- | --- | ---
-`--DataSource` | `-s` | `DataSource` | Network address (with port / instance) of the SQL Server. | Yes |
-`--InitialCatalog` | `-d` | `InitialCatalog` | Name of the database to use. | Yes |
-`--UserId` | `-u` | `UserId` | Username to authenticate the session with the database server. | No | `sa`
-`--Password` | `-p` | `Password` | Password that matches the username. | No |
-`--ListenPort` | `-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `1433`
-`--ListenAddress` | `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
-`--ServerName` | `-n` | `ServerName` | Name of proxy server to display to clients. | No | `Prisma/DB Proxy`
-`--DatabaseSettings` | `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
-`--AdminUserId` | `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `sa`
-`--Help` | `-?` | | Displays help text. | |
-#### CLI Examples
-```PowerShell
-dotnet PrismaDB-Proxy-MSSQL.dll -l 4000 -s 127.0.0.1\MSSQLInstance -d MyTestDB
+CLI | JSON/Env Variable | Description | Required | Default
+--- | --- | --- | --- | ---
+`-s` | `DataSource` | Network address (with port / instance) of the SQL Server. | Yes |
+`-d` | `InitialCatalog` | Name of the database to use. | Yes |
+`-u` | `UserId` | Username to authenticate the session with the database server. | No | `sa`
+`-p` | `Password` | Password that matches the username. | No |
+`-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `1433`
+`-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
+`-n` | `ServerName` | Name of proxy server to display to clients. | No | `Prisma/DB Proxy`
+`-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
+`-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `sa`
+
+
+## Sample Docker Scripts
+### MySQL Server with Prisma/DB Proxy on Linux (Linux Shell)
+```Shell
+docker run -d -p 3306:3306 \
+    -e MYSQL_ROOT_PASSWORD=toor \
+    --name PrismaDB_MySQL \
+    bazzilic/prismadb-mysql
+
+docker run -d -p 4000:4000 \
+    --link=PrismaDB_MySQL \
+    -e ListenPort=4000 \
+    -e ServerAddress=PrismaDB_MySQL \
+    -e ServerPort=3306 \
+    -e Database=testdb \
+    --name PrismaDB_Proxy \
+    aprismatic.azurecr.io/prismadb-proxy-mysql:alpine
 ```
+### SQL Server with Prisma/DB Proxy on Windows (PowerShell)
 ```PowerShell
-dotnet PrismaDB-Proxy-MSSQL.dll -l 4000 -s example.com,1433 -d MyTestDB
+docker run -d -p 1433:1433 `
+    -e SA_PASSWORD=saPwd123 `
+    -e ACCEPT_EULA=Y `
+    --name PrismaDB_SQL_Server `
+    aprismatic/mssql-server-windows-developer-fulltext
+
+$svrip = docker inspect `
+            --format='{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' `
+            PrismaDB_SQL_Server
+
+docker run -d -p 4000:4000 `
+    --link=PrismaDB_SQL_Server `
+    -e ListenPort=4000 `
+    -e DataSource=${svrip},1433 `
+    -e InitialCatalog=testdb `
+    --name PrismaDB_SQL_Server_Proxy `
+    aprismatic.azurecr.io/prismadb-proxy-mssql:win-sac2016
+
+$proxyip = docker inspect `
+            --format='{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' `
+            PrismaDB_SQL_Server_Proxy
+
+Write-Host -Foreground "green" "SQL Server Proxy is at $proxyip,4000"
 ```
+
 
 ## Supported Clients
 ### MySQL
@@ -207,3 +240,15 @@ Image: `aprismatic/mssql-server-windows-developer-fulltext`
 Tag | Description
 --- | ---
 `latest` | Windows SQL Server with full-text search installed necessary for `WILDCARD` encryption
+
+Image: `mcr.microsoft.com/mssql/server`
+
+Tag | Description
+--- | ---
+`latest` | Official image for Microsoft SQL Server on Linux for Docker Engine<br>Only use this if `WILDCARD` encryption will not be used in the deployment
+
+Image: `microsoft/mssql-server-windows-developer`
+
+Tag | Description
+--- | ---
+`latest` | Official Microsoft SQL Server Developer Edition images for Windows Containers<br>Only use this if `WILDCARD` encryption will not be used in the deployment

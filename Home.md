@@ -9,6 +9,7 @@ The current version of this wiki is compatible with version 0.2.8.171 of the cor
 1. [Getting Started (Proxies)](Getting-Started-(Proxies))
     1. [Quick Start](Getting-Started-(Proxies)#quick-start)
     1. [Configuration Options](Getting-Started-(Proxies)#configuration-options)
+    1. [Sample Docker Scripts](Getting-Started-(Proxies)#sample-docker-scripts)
     1. [Supported Clients](Getting-Started-(Proxies)#supported-clients)
     1. [Docker Images](Getting-Started-(Proxies)#docker-images)
 1. [Getting Started (Libraries)](Getting-Started-(Libraries))
