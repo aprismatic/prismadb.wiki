@@ -1,5 +1,5 @@
 ## MySQL
-Repository: `aprismatic.azurecr.io/prismadb-proxy-mysql`
+#### Repository: `aprismatic.azurecr.io/prismadb-proxy-mysql`
 
 Tag | Description
 --- | ---
@@ -11,7 +11,7 @@ Tag | Description
 `debug` | Same as `alpine-debug`
 
 ## SQL Server
-Repository: `aprismatic.azurecr.io/prismadb-proxy-mssql`
+#### Repository: `aprismatic.azurecr.io/prismadb-proxy-mssql`
 
 Tag | Description
 --- | ---
@@ -24,32 +24,32 @@ Tag | Description
 
 ## Supporting Images
 ### MySQL Server Images
-Repository: `bazzilic/prismadb-mysql`
+#### Repository: [`bazzilic/prismadb-mysql`](https://hub.docker.com/r/bazzilic/prismadb-mysql)
 
 Tag | Description
 --- | ---
 `latest` | Linux MySQL Server with UDFs necessary for homomorphic operations
 
 ### SQL Server Images
-Repository: `aprismatic/mssql-server-linux-fulltext`
+#### Repository: [`aprismatic/mssql-server-linux-fulltext`](https://hub.docker.com/r/aprismatic/mssql-server-linux-fulltext)
 
 Tag | Description
 --- | ---
 `latest` | Linux SQL Server with full-text search installed necessary for `WILDCARD` encryption
 
-Repository: `aprismatic/mssql-server-windows-developer-fulltext`
+#### Repository: [`aprismatic/mssql-server-windows-developer-fulltext`](https://hub.docker.com/r/aprismatic/mssql-server-windows-developer-fulltext)
 
 Tag | Description
 --- | ---
 `latest` | Windows SQL Server with full-text search installed necessary for `WILDCARD` encryption
 
-Repository: `mcr.microsoft.com/mssql/server`
+#### Repository: [`mcr.microsoft.com/mssql/server`](https://hub.docker.com/_/microsoft-mssql-server)
 
 Tag | Description
 --- | ---
 `latest` | Official image for Microsoft SQL Server on Linux for Docker Engine<br>Only use this if `WILDCARD` encryption will not be used in the deployment
 
-Repository: `microsoft/mssql-server-windows-developer`
+#### Repository: [`microsoft/mssql-server-windows-developer`](https://hub.docker.com/r/microsoft/mssql-server-windows-developer/)
 
 Tag | Description
 --- | ---
