@@ -9,7 +9,7 @@ Pull the Linux SQL Server with full-text search installed:
 ```PowerShell
 docker pull aprismatic/mssql-server-linux-fulltext:latest
 ```
-For a full list of supporting database server images, refer to [Supporting Images](Supporting-Images#supporting-images)
+For a full list of supporting database server images, refer to [Supporting Images](Docker-Images#supporting-images)
 
 
 ## 3. Pull / Load the Latest Prisma/DB Proxy Image
