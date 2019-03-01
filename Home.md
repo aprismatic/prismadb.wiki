@@ -6,8 +6,9 @@ The current version of this wiki is compatible with version 0.2.8.171 of the cor
 
 ## Contents
 1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
-1. [Quick Start (Proxies)](Quick-Start-(Proxies))
-1. [Quick Start (Libraries)](Quick-Start-(Libraries))
+1. Quick Starts
+    1. [Proxies](Quick-Start-(Proxies))
+    1. [Libraries](Quick-Start-(Libraries))
 1. [Metasyntax Used](Metasyntax-Used)
 1. [Language Structure](Language-Structure)
     1. [Literal Values](Language-Structure#literal-values)
@@ -18,6 +19,9 @@ The current version of this wiki is compatible with version 0.2.8.171 of the cor
 1. Data Definition Statements
     1. [CREATE TABLE](CREATE-TABLE)
     1. [ALTER TABLE](ALTER-TABLE)
+    1. [DROP TABLE](DROP-TABLE)
+    1. [SHOW TABLES](SHOW#SHOW-TABLES)
+    1. [SHOW COLUMNS](SHOW#SHOW-COLUMNS)
 1. Data Manipulation Statements
     1. [SELECT](SELECT)
     1. [INSERT](INSERT)
