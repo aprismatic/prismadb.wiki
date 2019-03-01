@@ -1,5 +1,6 @@
 ### Contents
 1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
+1. [Quick Start (Proxies)](Quick-Start-(Proxies))
 1. [Quick Start (Libraries)](Quick-Start-(Libraries))
 1. [Metasyntax Used](Metasyntax-Used)
 1. [Language Structure](Language-Structure)
