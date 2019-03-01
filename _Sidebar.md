@@ -1,11 +1,16 @@
 ### Contents
 1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
-1. Getting Started (Proxies)
+<details>
+<summary>1. Getting Started (Proxies)</summary>
+<p>
     1. [Quick Start](Quick-Start)
     1. [Configuration Options](Configuration-Options)
     1. [Sample Docker Scripts](Sample-Docker-Scripts)
     1. [Supported Clients](Supported-Clients)
     1. [Docker Images](Docker-Images)
+</p>
+</details>
+
 1. [Getting Started (Libraries)](Getting-Started-(Libraries))
 1. [Metasyntax Used](Metasyntax-Used)
 1. [Language Structure](Language-Structure)
