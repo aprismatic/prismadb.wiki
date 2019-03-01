@@ -1,0 +1,19 @@
+## MySQL
+Client |  URL | Supported
+--- | --- | ---
+MySQL CLI | | Yes
+MySQL Shell | https://dev.mysql.com/downloads/shell/ | Yes
+HeidiSQL | https://www.heidisql.com/ | Yes
+.NET MySqlConnector | https://www.nuget.org/packages/MySqlConnector/ | Yes*
+.NET MySql.Data | https://www.nuget.org/packages/MySql.Data/ | Yes*
+MySQL Workbench | https://dev.mysql.com/downloads/workbench/ | No
+
+## SQL Server
+Client |  URL | Supported
+--- | --- | ---
+sqlcmd | https://docs.microsoft.com/en-us/sql/tools/sqlcmd-utility | Yes
+.NET System.Data.SqlClient | https://www.nuget.org/packages/System.Data.SqlClient/ | Yes*
+SQL Server Management Studio | https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms | No
+HeidiSQL | https://www.heidisql.com/ | No
+
+> \* Prepared statements are not supported. Therefore, for some clients (especially .NET clients), you may need to set `SqlCommand.CommandType` to `CommandType.Text`.
