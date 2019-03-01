@@ -24,7 +24,7 @@ Tag | Description
 
 ## Supporting Images
 ### MySQL Server Images
-#### Repository: [`bazzilic/prismadb-mysql`](https://hub.docker.com/r/bazzilic/prismadb-mysql)
+#### Repository: [`aprismatic/prismadb-mysql`](https://hub.docker.com/r/aprismatic/prismadb-mysql)
 
 Tag | Description
 --- | ---
