@@ -3,24 +3,24 @@
 
 Tag | Description
 --- | ---
+`latest` |  Same as `alpine`
+`debug` | Same as `alpine-debug`
 `alpine` | Linux Alpine build
 `alpine-debug` | Linux Alpine build with query & response console output
 `win-sac2016` | Windows Server 2016 build
 `win-sac2016-debug` | Windows Server 2016 build with query & response console output
-`latest` |  Same as `alpine`
-`debug` | Same as `alpine-debug`
 
 ## SQL Server
 #### Repository: `aprismatic.azurecr.io/prismadb-proxy-mssql`
 
 Tag | Description
 --- | ---
+`latest` |  Same as `alpine`
+`debug` | Same as `alpine-debug`
 `alpine` | Linux Alpine build
 `alpine-debug` | Linux Alpine build with query & response console output
 `win-sac2016` | Windows Server 2016 build
 `win-sac2016-debug` | Windows Server 2016 build with query & response console output
-`latest` |  Same as `alpine`
-`debug` | Same as `alpine-debug`
 
 ## Supporting Images
 ### MySQL Server Images
@@ -28,7 +28,8 @@ Tag | Description
 
 Tag | Description
 --- | ---
-`latest` | Linux MySQL Server with UDFs necessary for homomorphic operations
+`latest` | Same as `5.7`
+`5.7` | MySQL Community Server 5.7 with UDFs necessary for homomorphic operations
 
 ### SQL Server Images
 #### Repository: [`aprismatic/mssql-server-linux-fulltext`](https://hub.docker.com/r/aprismatic/mssql-server-linux-fulltext)
