@@ -8,38 +8,39 @@ Install Docker by following the instructions at https://docs.docker.com/install/
 
 ### 2. Pull the latest database server image that supports Prisma/DB
 Pull the Linux SQL Server with full-text search installed:
-```
-docker pull aprismatic/mssql-server-linux-fulltext:latest
-```
+
+`docker pull aprismatic/mssql-server-linux-fulltext:latest`
+
 For a full list of supporting database server images, refer to [Supporting Images](Getting-Started-(Proxies)#supporting-images)
 
 
 ### 3. Pull / load the latest Prisma/DB proxy image
 #### IF you are provided with docker image in a tarball (`.tar`)
 Load the tarball into Docker:
-```
-docker load -i /path/to/image-tarball.tar
-```
+
+`docker load -i /path/to/image-tarball.tar`
+
 #### OR, if you are provided with docker registry credentials
 Login to the registry with the provided credentials, and pull the latest Linux Alpine build with query & response console output:
-```
-docker login aprismatic.azurecr.io -u <username> -p <password>
-docker pull aprismatic.azurecr.io/prismadb-proxy-mssql:alpine-debug
-```
+
+`docker login aprismatic.azurecr.io -u <username> -p <password>`
+
+`docker pull aprismatic.azurecr.io/prismadb-proxy-mssql:alpine-debug`
+
 For a full list of Prisma/DB proxy images, refer to [Docker Images](Getting-Started-(Proxies)#docker-images)
 
 
 ### 4. Launch the database server container
 And set the password for `sa` to `saPwd123`:
-```
-docker run -d --rm --name prismadb-db -p 1433:1433 -e SA_PASSWORD=saPwd123 -e ACCEPT_EULA=Y aprismatic/mssql-server-linux-fulltext
-```
+
+`docker run -d --rm --name prismadb-db -p 1433:1433 -e SA_PASSWORD=saPwd123 -e ACCEPT_EULA=Y aprismatic/mssql-server-linux-fulltext`
+
 
 ### 5. Launch the Prisma/DB proxy container
 And link it to the database container:
-```
-docker run --rm --name prismadb-proxy -p 4000:4000 --link=prismadb-db -e ListenPort=4000 -e DataSource=prismadb-db,1433 -e InitialCatalog=testdb aprismatic.azurecr.io/prismadb-proxy-mssql:alpine-debug
-```
+
+`docker run --rm --name prismadb-proxy -p 4000:4000 --link=prismadb-db -e ListenPort=4000 -e DataSource=prismadb-db,1433 -e InitialCatalog=testdb aprismatic.azurecr.io/prismadb-proxy-mssql:alpine-debug`
+
 This command sets the environment variables of the docker container for use with the proxy. For a full list of environment variables, refer to [Configuration Options](Getting-Started-(Proxies)#configuration-options)
 
 
