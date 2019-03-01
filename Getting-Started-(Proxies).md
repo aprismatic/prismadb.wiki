@@ -103,7 +103,7 @@ For the JSON settings file, it should be named as `settings.json` and placed in 
 
 ### MySQL
 CLI | JSON/Env Variable | Description | Required | Default
---- | --- | --- | --- | --- | ---
+--- | --- | --- | --- | ---
 `-s` | `ServerAddress` | Network address of the MySQL. | Yes |
 `-t` | `ServerPort` | TCP port, on which the MySQL listens. | No | `3306`
 `-d` | `Database` | Name of the database to use. | No |
