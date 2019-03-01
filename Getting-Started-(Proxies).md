@@ -87,7 +87,7 @@ Please note that Prisma/DB currently supports only a subset of the full SQL.
 We are constantly working to support more.
 If you encounter a problem with your queries, please head to the Issues section and let us know!
 
-Connect to the database server directly (`localhost:3306`) using any database management tool (HeidiSQL, MySQL Workbench, etc.) and you would be able to see the partially encrypted database as it is stored on the server, with the data in selected columns being encrypted.
+Connect to the database server directly (`localhost,1433`) using any database management tool (HeidiSQL, MySQL Workbench, etc.) and you would be able to see the partially encrypted database as it is stored on the server, with the data in selected columns being encrypted.
 
 
 ## Configuration Options
