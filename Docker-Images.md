@@ -4,11 +4,23 @@
 Tag | Description
 --- | ---
 `latest` |  Same as `alpine`
-`debug` | Same as `alpine-debug`
-`alpine` | Linux Alpine build
-`alpine-debug` | Linux Alpine build with query & response console output
-`win-sac2016` | Windows Server 2016 build
-`win-sac2016-debug` | Windows Server 2016 build with query & response console output
+`alpine` | Latest Linux Alpine build
+`win-sac2016` | Latest Windows Server 2016 build
+`debug` | Same as `debug-alpine`
+`debug-alpine` | Latest Linux Alpine build with query & response console output
+`debug-win-sac2016` | Latest Windows Server 2016 build with query & response console output
+`x.x` | Same as `x.x-alpine`
+`x.x-alpine` | Latest `major.minor` version Linux Alpine build
+`x.x-win-sac2016` | Latest `major.minor` version Windows Server 2016 build
+`debug-x.x` | Same as `debug-x.x-alpine`
+`debug-x.x-alpine` | Latest `major.minor` version Linux Alpine build with query & response console output
+`debug-x.x-win-sac2016` | Latest `major.minor` version Windows Server 2016 build with query & response console output
+`x.x.x.x` | Same as `x.x.x.x-alpine`
+`x.x.x.x-alpine` | Exact version of Linux Alpine build
+`x.x.x.x-win-sac2016` | Exact version of Windows Server 2016 build
+`debug-x.x.x.x` | Same as `debug-x.x.x.x-alpine`
+`debug-x.x.x.x-alpine` | Exact version of Linux Alpine build with query & response console output
+`debug-x.x.x.x-win-sac2016` | Exact version of Windows Server 2016 build with query & response console output
 
 ## SQL Server
 #### Repository: `aprismatic.azurecr.io/prismadb-proxy-mssql`
@@ -16,11 +28,23 @@ Tag | Description
 Tag | Description
 --- | ---
 `latest` |  Same as `alpine`
-`debug` | Same as `alpine-debug`
-`alpine` | Linux Alpine build
-`alpine-debug` | Linux Alpine build with query & response console output
-`win-sac2016` | Windows Server 2016 build
-`win-sac2016-debug` | Windows Server 2016 build with query & response console output
+`alpine` | Latest Linux Alpine build
+`win-sac2016` | Latest Windows Server 2016 build
+`debug` | Same as `debug-alpine`
+`debug-alpine` | Latest Linux Alpine build with query & response console output
+`debug-win-sac2016` | Latest Windows Server 2016 build with query & response console output
+`x.x` | Same as `x.x-alpine`
+`x.x-alpine` | Latest `major.minor` version Linux Alpine build
+`x.x-win-sac2016` | Latest `major.minor` version Windows Server 2016 build
+`debug-x.x` | Same as `debug-x.x-alpine`
+`debug-x.x-alpine` | Latest `major.minor` version Linux Alpine build with query & response console output
+`debug-x.x-win-sac2016` | Latest `major.minor` version Windows Server 2016 build with query & response console output
+`x.x.x.x` | Same as `x.x.x.x-alpine`
+`x.x.x.x-alpine` | Exact version of Linux Alpine build
+`x.x.x.x-win-sac2016` | Exact version of Windows Server 2016 build
+`debug-x.x.x.x` | Same as `debug-x.x.x.x-alpine`
+`debug-x.x.x.x-alpine` | Exact version of Linux Alpine build with query & response console output
+`debug-x.x.x.x-win-sac2016` | Exact version of Windows Server 2016 build with query & response console output
 
 ## Supporting Images
 ### MySQL Server Images
