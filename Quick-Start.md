@@ -18,12 +18,18 @@ Load the tarball into Docker:
 ```PowerShell
 docker load -i /path/to/image-tarball.tar
 ```
+
+And check the image name:
+```PowerShell
+docker image ls
+```
+
 ### OR, if you are provided with docker registry credentials
 Login to the registry with the provided credentials, and pull the latest Linux Alpine build with query & response console output:
 ```PowerShell
 docker login aprismatic.azurecr.io -u <username> -p <password>
 
-docker pull aprismatic.azurecr.io/prismadb-proxy-mssql:alpine-debug
+docker pull aprismatic.azurecr.io/prismadb-proxy-mssql:debug-alpine
 ```
 For a full list of Prisma/DB proxy images, refer to [Docker Images](Docker-Images)
 
@@ -37,7 +43,7 @@ docker run -d --rm --name prismadb-db -p 1433:1433 -e SA_PASSWORD=saPwd123 -e AC
 ## 5. Launch the Prisma/DB Proxy Container
 And link it to the database container:
 ```PowerShell
-docker run --rm --name prismadb-proxy -p 4000:4000 --link=prismadb-db -e ListenPort=4000 -e DataSource=prismadb-db,1433 -e InitialCatalog=testdb aprismatic.azurecr.io/prismadb-proxy-mssql:alpine-debug
+docker run --rm --name prismadb-proxy -p 4000:4000 --link=prismadb-db -e ListenPort=4000 -e DataSource=prismadb-db,1433 -e InitialCatalog=testdb aprismatic.azurecr.io/prismadb-proxy-mssql:debug-alpine
 ```
 This command sets the environment variables of the docker container for use with the proxy. For a full list of environment variables, refer to [Configuration Options](Configuration-Options)
 
