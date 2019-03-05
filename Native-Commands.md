@@ -56,10 +56,10 @@ PRISMADB DECRYPT Product.Price;
 ## REGISTER USER (MySQL Only)
 The specified user credentials will be stored in the proxy for authentication with both the client and server. This is required as credentials from MySQL clients are hashed.
 ```
-PRISMADB REGISTER USER userid PASS password
+PRISMADB REGISTER USER userid PASSWORD password
 ```
 * `userid` and `password` are string literal values. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
 #### Examples
 ```
-PRISMADB REGISTER USER 'root' PASS 'qwerty123';
+PRISMADB REGISTER USER 'root' PASSWORD 'qwerty123';
 ```
