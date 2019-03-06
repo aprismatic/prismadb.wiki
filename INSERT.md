@@ -1,6 +1,6 @@
 ### MySQL
 ```
-INSERT INTO table
+INSERT [INTO] table
     (column,...)
     VALUES
     value-list,...
@@ -21,7 +21,7 @@ INSERT INTO table1 (col1, col2, col3, col4)
 ---
 ### SQL Server
 ```
-INSERT INTO table
+INSERT [INTO] table
     (column,...)
     VALUES
     value-list,...
