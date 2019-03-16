@@ -55,6 +55,14 @@ Tag | Description
 `latest` | Same as `5.7`
 `5.7` | MySQL Community Server 5.7 with UDFs necessary for homomorphic operations
 
+### PostgreSQL Server Images
+#### Repository: [`aprismatic/prismadb-postgres`](https://hub.docker.com/r/aprismatic/prismadb-postgres)
+
+Tag | Description
+--- | ---
+`latest` | Same as `10`
+`10` | PostgreSQL Server 10 with Prisma/DB UDFs necessary for homomorphic operations
+
 ### SQL Server Images
 #### Repository: [`aprismatic/mssql-server-linux-fulltext`](https://hub.docker.com/r/aprismatic/mssql-server-linux-fulltext)
 
