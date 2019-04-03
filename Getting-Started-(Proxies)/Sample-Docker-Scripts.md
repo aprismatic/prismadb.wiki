@@ -3,7 +3,7 @@
 docker run -d -p 3306:3306 \
     -e MYSQL_ROOT_PASSWORD=toor \
     --name PrismaDB_MySQL \
-    bazzilic/prismadb-mysql
+    aprismatic/prismadb-mysql
 
 docker run -d -p 4000:4000 \
     --link=PrismaDB_MySQL \
