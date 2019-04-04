@@ -4,6 +4,7 @@ Client |  URL | Supported
 MySQL CLI | | Yes
 MySQL Shell | https://dev.mysql.com/downloads/shell/ | Yes
 HeidiSQL | https://www.heidisql.com/ | Yes
+pymysql | https://pymysql.readthedocs.io/en/latest/ | Yes
 .NET MySqlConnector | https://www.nuget.org/packages/MySqlConnector/ | Yes*
 .NET MySql.Data | https://www.nuget.org/packages/MySql.Data/ | Yes*
 MySQL Workbench | https://dev.mysql.com/downloads/workbench/ | No
