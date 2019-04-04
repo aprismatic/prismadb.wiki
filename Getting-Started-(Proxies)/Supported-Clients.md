@@ -12,6 +12,7 @@ MySQL Workbench | https://dev.mysql.com/downloads/workbench/ | No
 Client |  URL | Supported
 --- | --- | ---
 sqlcmd | https://docs.microsoft.com/en-us/sql/tools/sqlcmd-utility | Yes
+pymssql | http://pymssql.org/en/stable/ | Yes
 .NET System.Data.SqlClient | https://www.nuget.org/packages/System.Data.SqlClient/ | Yes*
 SQL Server Management Studio | https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms | No
 HeidiSQL | https://www.heidisql.com/ | No
