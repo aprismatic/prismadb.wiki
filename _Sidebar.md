@@ -14,6 +14,7 @@
     1. [Expression Syntax](Language-Structure#expression-syntax)
 1. [Data Types](Data-Types)
 1. [Encryption Schemes](Encryption-Schemes)
+    1. [Support Matrix](Encryption-Schemes#support-matrix)
 1. Data Definition Statements
     1. [CREATE TABLE](CREATE-TABLE)
     1. [ALTER TABLE](ALTER-TABLE)
