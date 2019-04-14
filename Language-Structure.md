@@ -15,7 +15,7 @@ Numeric | `123`, `1.23`
 Date & Time | `'YYYY-MM-DD HH:MM:SS'` or<br />`'YY-MM-DD HH:MM:SS'`
 Hex Bytes | `'0x00000000'`
 
-### PostgreSQL Server
+### PostgreSQL
 Literal Data Type | Representation
 --- | ---
 String | `'a string'`
