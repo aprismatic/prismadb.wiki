@@ -40,3 +40,24 @@ ALTER TABLE Table1 ALTER COLUMN
 ALTER TABLE [Table1] ALTER COLUMN
     [Col1] INT NULL;
 ```
+---
+### PostgreSQL
+```
+ALTER TABLE table
+    alter_specification
+
+alter_specification:
+    ALTER COLUMN column
+    [TYPE datatype]
+    [ENCRYPTED [FOR (encryption_type,...)]]
+    [, ALTER column (SET | DROP) NOT NULL]
+    [, ALTER column (SET | DROP) DEFAULT [default_value]]
+```
+* For more information on `table`, refer to [Language Structure - Schema Object Names (PostgreSQL)](Language-Structure#postgresql-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (PostgreSQL)](Language-Structure#postgresql-1)
+* For more information on `datatype`, `encryption_type` or `default_value`, refer to [Data Definition Statements - CREATE TABLE (PostgreSQL)](CREATE-TABLE#postgresql)
+#### Examples
+```
+ALTER TABLE table1 ALTER COLUMN
+    col1 TYPE INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH), ALTER col1 SET NOT NULL;
+```

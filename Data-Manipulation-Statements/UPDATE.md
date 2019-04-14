@@ -49,3 +49,29 @@ UPDATE Table1
 UPDATE [Table1]
     SET [Col1] = 0;
 ```
+---
+### PostgreSQL
+```
+UPDATE table SET
+    assignment,...
+    [WHERE where_condition]
+
+assignment:
+    column = expression
+
+where_condition:
+    expression
+```
+* For more information on `table`, refer to [Language Structure - Schema Object Names (PostgreSQL)](Language-Structure#postgresql-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (PostgreSQL)](Language-Structure#postgresql-1)
+* For more information on `expression`, refer to [Language Structure - Expression Syntax](Language-Structure#expression-syntax)
+#### Examples
+```
+UPDATE table1
+    SET col1 = 12, col2 = 'abc'
+    WHERE ( col3 = 0 ) AND ( col4 = 'test' );
+```
+```
+UPDATE "table1"
+    SET "col1" = 0;
+```

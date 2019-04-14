@@ -37,3 +37,19 @@ Data Type | Description
 `FLOAT` | Floating-point numeric value.
 
 * `length` values for SQL Server datatypes can also be defined as `MAX`.
+
+## PostgreSQL
+Data Type | Description
+--- | ---
+`INT4` / `INT` / `INTEGER` | 4 bytes signed integer.
+`INT2` / `SMALLINT` | 2 bytes signed integer.
+`INT8` / `BIGINT` | 8 bytes signed integer.
+`SERIAL` | 4 bytes signed auto-incrementing integer.
+`FLOAT4` / `REAL` | 4 bytes floating-point numeric value.
+`FLOAT8` / `DOUBLE PRECISION` | 8 bytes floating-point numeric value.
+`CHAR[(length)]` | Fixed length string with optional length described in parenthesis.
+`VARCHAR[(length)]` | Variable length string with optional length described in parenthesis.
+`TEXT[(length)]` | Non-indexed / unsearchable variable length string with optional length described in parenthesis.
+`BYTEA` | Variable length binary string.
+`DATE` | Date value in `'YYYY-MM-DD'` format.
+`TIMESTAMP` | Date and time values in `'YYYY-MM-DD HH:MM:SS'` format.

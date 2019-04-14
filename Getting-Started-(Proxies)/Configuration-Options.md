@@ -11,7 +11,7 @@ For the JSON settings file, it should be named as `settings.json` and placed in 
 ## MySQL
 CLI Option | JSON/Env Variable | Description | Required | Default
 --- | --- | --- | --- | ---
-`-s` | `ServerAddress` | Network address of the MySQL. | Yes |
+`-s` | `ServerAddress` | Network address of the MySQL server. | Yes |
 `-t` | `ServerPort` | TCP port, on which the MySQL listens. | No | `3306`
 `-d` | `Database` | Name of the database to use. | No |
 `-u` | `UserId` | Username to authenticate the session with the database server. | No | `root`
@@ -26,10 +26,19 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 --- | --- | --- | --- | ---
 `-s` | `DataSource` | Network address (with port / instance) of the SQL Server. | Yes |
 `-d` | `InitialCatalog` | Name of the database to use. | Yes |
-`-u` | `UserId` | Username to authenticate the session with the database server. | No | `sa`
-`-p` | `Password` | Password that matches the username. | No |
 `-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `1433`
 `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
 `-n` | `ServerName` | Name of proxy server to display to clients. | No | `Prisma/DB Proxy`
 `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `sa`
+
+## PostgreSQL
+CLI Option | JSON/Env Variable | Description | Required | Default
+--- | --- | --- | --- | ---
+`-s` | `ServerAddress` | Network address of the PostgreSQL server. | Yes |
+`-t` | `ServerPort` | TCP port, on which the PostgreSQL listens. | No | `5432`
+`-d` | `Database` | Name of the database to use. | No |
+`-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `5432`
+`-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
+`-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
+`-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `postgres`

@@ -24,7 +24,7 @@ default_increment_option:
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 * Currently, `AUTO_INCREMENT` must be paired with  the `PRIMARY KEY` attribute, due to MySQL's restrictions on auto incrementing columns. Future releases will support key attributes to be defined separately.
 * Encryption of auto incrementing columns are not supported.
-* If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
+* If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
 #### Examples
 ```
 CREATE TABLE table1
@@ -73,7 +73,7 @@ default_increment_option:
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 * Currently, only `IDENTITY(1,1)` (seed of 1, increment by 1) incrementing property is supported. Future releases will support customizable seed and increment values.
 * Encryption of auto incrementing columns are not supported.
-* If an auto incrementing column is not defined, Prisma/DB will create an additional `rowId` column which is not visible to the user for indexing purposes.
+* If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
 #### Examples
 ```
 CREATE TABLE Table1
@@ -91,5 +91,51 @@ CREATE TABLE [Table1]
     [Col1] INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
     [Col2] TEXT ENCRYPTED FOR(STORE),
     [Col3] FLOAT DEFAULT 0.0
+);
+```
+---
+### PostgreSQL
+```
+CREATE TABLE table
+    (create_definition,...)
+
+create_definition:
+    column column_definition
+
+column_definition:
+    data_type [encryption_option] [NOT NULL | NULL] [default_option]
+
+encryption_option:
+    ENCRYPTED [FOR (encryption_type,...)]
+
+default_increment_option:
+    DEFAULT default_value
+```
+* For more information on `table`, refer to [Language Structure - Schema Object Names (PostgreSQL)](Language-Structure#postgresql-1)
+* For more information on `column`, refer to [Language Structure - Schema Object Names (PostgreSQL)](Language-Structure#postgresql-1)
+* For more information on `data_type`, refer to [Data Types (PostgreSQL)](Data-Types#postgresql)
+* `default_value` can be `CURRENT_TIMESTAMP`, or literal values defined at [Language Structure - Literal Values (PostgreSQL)](Language-Structure#postgresql)
+* Encryption of columns with `default_value` is currently not supported.
+* For more information on `encryption_type`, refer to [Encryption Schemes](Encryption-Schemes)
+* If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
+* Encryption of auto incrementing (`SERIAL`) columns are not supported.
+* If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
+#### Examples
+```
+CREATE TABLE table1
+(
+    col1 SERIAL,
+    col2 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH) NOT NULL,
+    col3 INT NOT NULL,
+    col4 VARCHAR(100) ENCRYPTED FOR(STORE, SEARCH),
+    col5 VARCHAR(100) ENCRYPTED
+);
+```
+```
+CREATE TABLE "table1"
+(
+    "col1" INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH),
+    "col2" TEXT ENCRYPTED FOR(STORE),
+    "col3" DOUBLE DEFAULT 0.0
 );
 ```
