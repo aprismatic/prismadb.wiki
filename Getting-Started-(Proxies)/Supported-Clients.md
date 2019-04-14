@@ -18,4 +18,10 @@ pymssql | http://pymssql.org/en/stable/ | Yes
 SQL Server Management Studio | https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms | No
 HeidiSQL | https://www.heidisql.com/ | No
 
+## PostgreSQL
+Client |  URL | Supported
+--- | --- | ---
+.NET Npgsql | https://www.npgsql.org/ | Yes*
+HeidiSQL | https://www.heidisql.com/ | Partial
+
 > \* Prepared statements are not supported. Therefore, for some clients (especially .NET clients), you may need to set `SqlCommand.CommandType` to `CommandType.Text`.
