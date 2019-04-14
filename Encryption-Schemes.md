@@ -10,3 +10,21 @@ Encryption Scheme | Description
 * A single column can be encrypted with multiple encryption schemes, or none. Columns encrypted with multiple encryption schemes will take up more space in the encrypted database. Columns without any encryption schemes are stored as plaintext.
 * Additional supporting columns will also be added for encrypted tables.
 * If only `SEARCH` or/and `RANGE` or/and `WILDCARD` encryption schemes are defined, the `STORE` encryption scheme will automatically be added as well.
+
+## Support Matrix
+Operation | `STORE` | `SEARCH` | `ADDITION` | `MULTIPLICATION` | `RANGE` | `WILDCARD`
+--- | --- | --- | --- | --- | --- | ---
+`=` | - | O | - | - | - | -
+`+` | - | - | O | - | - | -
+`-` | - | - | O | - | - | -
+`*` | - | - | - | O | - | -
+`/` | - | - | - | O | - | -
+`<` | - | - | - | - | O | -
+`>` | - | - | - | - | O | -
+`<=` | - | O | - | - | O | -
+`>=` | - | O | - | - | O | -
+`LIKE` | - | - | - | - | - | O
+`SUM()` | - | - | O | - | - | -
+`COUNT()` | - | - | - | - | - | -
+`AVG()` | - | - | O | - | - | -
+* 'O' signifies required encryption scheme for the operation. 
