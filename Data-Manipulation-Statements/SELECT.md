@@ -67,7 +67,7 @@ select_expression:
   | table.*
 
 join_clause:
-    [INNER | LEFT [OUTER] | RIGHT [OUTER] | CROSS] JOIN
+    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN
     table_reference [ON column = column]
 
 where_condition:
@@ -120,7 +120,7 @@ select_expression:
   | table.*
 
 join_clause:
-    [INNER | LEFT [OUTER] | RIGHT [OUTER] | CROSS] JOIN
+    [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN
     table_reference [ON column = column]
 
 where_condition:
