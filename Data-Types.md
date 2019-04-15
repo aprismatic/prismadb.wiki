@@ -5,6 +5,9 @@ Data Type | Description
 `TINYINT` | 1 byte signed integer.
 `SMALLINT` | 2 bytes signed integer.
 `BIGINT` | 8 bytes signed integer.
+`FLOAT` | 4 bytes floating-point numeric value.
+`DOUBLE` | 8 bytes floating-point numeric value.
+`DECIMAL` | Exact precision numeric value.
 `CHAR[(length)]` | Fixed length string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `VARCHAR(length)` | Variable length string with compulsory maximum length described in parenthesis.
 `TEXT` | Non-indexed / unsearchable variable length string.
@@ -13,7 +16,6 @@ Data Type | Description
 `DATE` | Date value in `'YYYY-MM-DD'` format.
 `DATETIME` | Date and time values in `'YYYY-MM-DD HH:MM:SS'` format.
 `TIMESTAMP` | Date and time values in `'YYYY-MM-DD HH:MM:SS'` format in UTC.
-`DOUBLE` | Floating-point numeric value.
 `ENUM(value,...)` | String object with a corresponding numeric index.
 `BLOB` | Non-indexed / unsearchable variable length binary data.
 
@@ -24,6 +26,8 @@ Data Type | Description
 `TINYINT` | 1 byte unsigned integer.
 `SMALLINT` | 2 bytes signed integer.
 `BIGINT` | 8 bytes signed integer.
+`FLOAT` | 8 bytes floating-point numeric value.
+`DECIMAL` | Exact precision numeric value.
 `CHAR[(length)]` | Fixed length string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `VARCHAR[(length)]` | Variable length string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
 `NCHAR[(length)]` | Fixed length Unicode string with optional length described in parenthesis. If length is not defined, it defaults to a length of 1.
@@ -34,7 +38,6 @@ Data Type | Description
 `UNIQUEIDENTIFIER` | GUID value.
 `DATE` | Date value in `'YYYY-MM-DD'` format.
 `DATETIME` | Date and time values in `'YYYY-MM-DD HH:MM:SS'` format.
-`FLOAT` | Floating-point numeric value.
 
 * `length` values for SQL Server datatypes can also be defined as `MAX`.
 
@@ -47,6 +50,7 @@ Data Type | Description
 `SERIAL` | 4 bytes signed auto-incrementing integer.
 `FLOAT4` / `REAL` | 4 bytes floating-point numeric value.
 `FLOAT8` / `DOUBLE PRECISION` | 8 bytes floating-point numeric value.
+`DECIMAL` | Exact precision numeric value.
 `CHAR[(length)]` | Fixed length string with optional length described in parenthesis.
 `VARCHAR[(length)]` | Variable length string with optional length described in parenthesis.
 `TEXT[(length)]` | Non-indexed / unsearchable variable length string with optional length described in parenthesis.
