@@ -19,15 +19,16 @@ using (var conn = new PrismaSqlConnection(connectionString))
 
     using (var command = new PrismaSqlCommand("SELECT col1, col2, col3 FROM table1", conn))
     {
-        var reader = command.ExecuteReader();
-
-        Console.WriteLine($"{reader.Columns[0].ColumnName}, " +
-                            $"{reader.Columns[1].ColumnName}, " +
-                            $"{reader.Columns[2].ColumnName}");
-
-        while (reader.Read())
+        using (var reader = command.ExecuteReader())
         {
-            Console.WriteLine($"{reader[0]}, {reader[1]}, {reader[2]}");
+            Console.WriteLine($"{reader.Columns[0].ColumnName}, " +
+                                $"{reader.Columns[1].ColumnName}, " +
+                                $"{reader.Columns[2].ColumnName}");
+
+            while (reader.Read())
+            {
+                Console.WriteLine($"{reader[0]}, {reader[1]}, {reader[2]}");
+            }
         }
     }
 }
