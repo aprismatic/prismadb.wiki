@@ -54,10 +54,10 @@ alter_specification:
 * For more information on `column_definition`, refer to [Data Definition Statements - CREATE TABLE (PostgreSQL)](CREATE-TABLE#postgresql)
 #### Examples
 ```
-ALTER TABLE table1 MODIFY COLUMN
+ALTER TABLE table1 ALTER COLUMN
     col1 INT ENCRYPTED FOR(MULTIPLICATION, ADDITION, SEARCH) NOT NULL;
 ```
 ```
-ALTER TABLE "table1" MODIFY COLUMN
+ALTER TABLE "table1" ALTER COLUMN
     "col1" INT NULL;
 ```
