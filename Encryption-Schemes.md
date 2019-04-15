@@ -27,4 +27,5 @@ Operation | `STORE` | `SEARCH` | `ADDITION` | `MULTIPLICATION` | `RANGE` | `WILD
 `SUM()` | - | - | O | - | - | -
 `COUNT()` | - | - | - | - | - | -
 `AVG()` | - | - | O | - | - | -
-* 'O' signifies required encryption scheme for the operation. 
+* 'O' signifies required encryption scheme for the operation.
+* Plain-text columns support all native operations and are not restricted to the operators or functions listed here.
