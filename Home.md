@@ -6,6 +6,7 @@ The current version of this wiki is compatible with **version 0.3.0.x** of Prism
 
 ## Contents
 1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
+1. [Changelog](Changelog)
 1. Getting Started (Proxies)
     1. [Quick Start](Quick-Start)
     1. [Configuration Options](Configuration-Options)
