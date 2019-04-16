@@ -42,3 +42,4 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
 `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `postgres`
+`-cc` | `CockroachMode` | Enables CockroachDB compatibility mode for connecting to a CockroachDB server. | No | `false`
