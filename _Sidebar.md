@@ -32,3 +32,4 @@
     1. [ENCRYPT](Native-Commands#encrypt)
     1. [DECRYPT](Native-Commands#decrypt)
     1. [REGISTER USER](Native-Commands#register-user-mysql-only)
+1. [Changelog](Changelog)
