@@ -2,7 +2,7 @@ Welcome to the PrismaDB wiki! This wiki aims to help you understand and use the 
 
 Supported SQL queries and commands are described in this wiki, together with its explanation and examples. Any other valid SQL queries will be executed at the actual database directly without passing through the transformative core encryption module.
 
-The current version of this wiki is compatible with **version 0.3.0.x** of Prisma/DB proxies and libraries.
+The current version of this wiki is compatible with **version 0.3.x.x** of Prisma/DB proxies and libraries.
 
 ## Contents
 1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
