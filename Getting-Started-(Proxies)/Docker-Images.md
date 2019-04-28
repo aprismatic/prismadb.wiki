@@ -45,9 +45,8 @@ Tag | Description
 
 Tag | Description
 --- | ---
-`latest` | Same as `ltsc2019`
-`ltsc2019` | SQL Server with full-text search installed necessary for `WILDCARD` encryption on Windows Server Core 2019
-`ltsc2016` | SQL Server with full-text search installed necessary for `WILDCARD` encryption on Windows Server Core 2016
+`latest` | SQL Server with full-text search installed necessary for `WILDCARD` encryption on Windows Server Core 2019
+
 #### Repository: [`mcr.microsoft.com/mssql/server`](https://hub.docker.com/_/microsoft-mssql-server)
 
 Tag | Description
