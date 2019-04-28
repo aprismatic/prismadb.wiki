@@ -39,14 +39,15 @@ Tag | Description
 
 Tag | Description
 --- | ---
-`latest` | Linux SQL Server with full-text search installed necessary for `WILDCARD` encryption
+`latest` | SQL Server with full-text search installed necessary for `WILDCARD` encryption on Ubuntu 16.04
 
 #### Repository: [`aprismatic/mssql-server-windows-developer-fulltext`](https://hub.docker.com/r/aprismatic/mssql-server-windows-developer-fulltext)
 
 Tag | Description
 --- | ---
-`latest` | Windows SQL Server with full-text search installed necessary for `WILDCARD` encryption
-
+`latest` | Same as `ltsc2019`
+`ltsc2019` | SQL Server with full-text search installed necessary for `WILDCARD` encryption on Windows Server Core 2019
+`ltsc2016` | SQL Server with full-text search installed necessary for `WILDCARD` encryption on Windows Server Core 2016
 #### Repository: [`mcr.microsoft.com/mssql/server`](https://hub.docker.com/_/microsoft-mssql-server)
 
 Tag | Description
