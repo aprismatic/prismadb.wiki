@@ -1,3 +1,27 @@
+### 03-05-2019
+Database | Version
+--- | ---
+MySQL | 0.3.1.53
+SQL Server | 0.3.1.79
+PostgreSQL | 0.3.1.17
+* [CHG] Faster TCP connectivity with clients, especially MySQL and PostgreSQL.
+
+### 30-04-2019
+Database | Version
+--- | ---
+MySQL | 0.3.1.52
+SQL Server | 0.3.1.78
+PostgreSQL | 0.3.1.16
+* [CHG] Increased precision for `LINREG()`.
+
+### 30-04-2019
+Database | Version
+--- | ---
+MySQL | 0.3.1.51
+SQL Server | 0.3.1.77
+PostgreSQL | 0.3.1.15
+* [NEW] Initial support for `MIN()`, `MAX()` and `LINREG()`.
+
 ### 16-04-2019
 Database | Version
 --- | ---
