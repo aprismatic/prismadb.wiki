@@ -1,3 +1,11 @@
+### 07-05-2019
+Database | Version
+--- | ---
+MySQL | 0.3.1.54
+SQL Server | 0.3.1.80
+PostgreSQL | 0.3.1.18
+* [FIX] Fix support for `NULL`s in intermediate queries.
+
 ### 03-05-2019
 Database | Version
 --- | ---
