@@ -1,3 +1,12 @@
+### 09-05-2019
+Database | Version
+--- | ---
+MySQL | 0.3.1.55
+SQL Server | 0.3.1.81
+PostgreSQL | 0.3.1.19
+* [NEW] Multiple table support for `LINREG()`.
+* [CHG] Internal structure of `FROM`.
+
 ### 07-05-2019
 Database | Version
 --- | ---
