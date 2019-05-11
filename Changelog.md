@@ -1,3 +1,11 @@
+### 12-05-2019
+Database | Version
+--- | ---
+MySQL | 0.3.1.56
+SQL Server | 0.3.1.82
+PostgreSQL | 0.3.1.20
+* [NEW] More descriptive error messages for `LINREG()`.
+
 ### 09-05-2019
 Database | Version
 --- | ---
