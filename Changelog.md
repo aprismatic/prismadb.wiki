@@ -1,6 +1,14 @@
 ### 16-05-2019
 Database | Version
 --- | ---
+MySQL | 0.3.1.58
+SQL Server | 0.3.1.84
+PostgreSQL | 0.3.1.22
+* [FIX] NULL exception when performing complex computations over multiple threads.
+
+### 15-05-2019
+Database | Version
+--- | ---
 MySQL | 0.3.1.57
 SQL Server | 0.3.1.83
 PostgreSQL | 0.3.1.21
