@@ -2,8 +2,7 @@
 ```
 SELECT
     * | select_expression,...
-    FROM table_reference,...
-    [join_clause...]
+    FROM source,...
     [WHERE where_condition]
     [GROUP BY column,...]
     [ORDER BY order_column,...]
@@ -12,6 +11,9 @@ SELECT
 select_expression:
     expression [[AS] alias]
   | table.*
+
+source:
+    table_reference [join_clause,...]
 
 join_clause:
     [INNER | LEFT [OUTER] | RIGHT [OUTER] | CROSS] JOIN
@@ -56,8 +58,7 @@ SELECT *
 SELECT
     [TOP count | TOP (count)]
     * | select_expression,...
-    FROM table_reference,...
-    [join_clause...]
+    FROM source,...
     [WHERE where_condition]
     [GROUP BY column,...]
     [ORDER BY order_column,...]
@@ -65,6 +66,9 @@ SELECT
 select_expression:
     expression [[AS] alias]
   | table.*
+
+source:
+    table_reference [join_clause,...]
 
 join_clause:
     [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN
@@ -108,8 +112,7 @@ SELECT *
 ```
 SELECT
     * | select_expression,...
-    FROM table_reference,...
-    [join_clause...]
+    FROM source,...
     [WHERE where_condition]
     [GROUP BY column,...]
     [ORDER BY order_column,...]
@@ -118,6 +121,9 @@ SELECT
 select_expression:
     expression [[AS] alias]
   | table.*
+
+source:
+    table_reference [join_clause,...]
 
 join_clause:
     [INNER | LEFT [OUTER] | RIGHT [OUTER] | FULL [OUTER] | CROSS] JOIN
