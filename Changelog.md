@@ -1,10 +1,18 @@
+### 16-05-2019
+Database | Version
+--- | ---
+MySQL | 0.3.1.57
+SQL Server | 0.3.1.83
+PostgreSQL | 0.3.1.21
+* [FIX] Overflow issue when returning result after a large number of homomorphic computations.
+
 ### 12-05-2019
 Database | Version
 --- | ---
 MySQL | 0.3.1.56
 SQL Server | 0.3.1.82
 PostgreSQL | 0.3.1.20
-* [NEW] More descriptive error messages for `LINREG()`.
+* [CHG] More descriptive error messages for `LINREG()`.
 
 ### 09-05-2019
 Database | Version
