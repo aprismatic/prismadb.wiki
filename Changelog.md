@@ -1,3 +1,12 @@
+### 19-05-2019
+Database | Version
+--- | ---
+MySQL | 0.3.2.59
+SQL Server | 0.3.2.85
+PostgreSQL | 0.3.2.23
+* [CHG] All returned data in result tables are either in `decimal` for floating point values and `long` for integer values.
+* [CHG] Size of Docker images have been shrunk by about 80MB.
+
 ### 16-05-2019
 Database | Version
 --- | ---
