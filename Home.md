@@ -38,4 +38,5 @@ The current version of this wiki is compatible with **version 0.3.x.x** of Prism
     1. [UPDATE KEYS](Native-Commands#update-keys)
     1. [ENCRYPT](Native-Commands#encrypt)
     1. [DECRYPT](Native-Commands#decrypt)
+    1. [REBALANCE OPETREE](Native-Commands#rebalance-opetree)
     1. [REGISTER USER](Native-Commands#register-user-mysql-only)
