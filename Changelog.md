@@ -5,6 +5,7 @@ MySQL | 0.3.3.64
 SQL Server | 0.3.3.92
 PostgreSQL | 0.3.3.28
 * [CHG] New `RANGE` encryption, utilizing Order Preserving Encoding (OPE).
+* [CHG] Full support for `MIN()` and `MAX()`.
 
 ### 19-05-2019
 Database | Version
