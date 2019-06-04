@@ -4,7 +4,7 @@ Encryption Scheme | Description
 `SEARCH` | Encrypt with fingerprint.<br />Searchable, for exact match.<br />Available for all datatypes.<br />Stored as `column_name.Fingerprint` in the table.
 `ADDITION` | Encrypt with Paillier.<br />Unsearchable.<br />Able to perform addition and subtraction arithmetics.<br />Available only for numeric datatypes.<br />Stored as `column_name.Paillier.Enc` in the table.
 `MULTIPLICATION` | Encrypt with ElGamal.<br />Unsearchable.<br />Able to perform multiplication and division arithmetics.<br />Available only for numeric datatypes.<br />Stored as `column_name.ElGamal.Enc` in the table.
-`RANGE` | Encrypt with Order Preserving Encoding (Versions 0.3.3 and above).<br />Searchable, for less than / greater than (equals) matches.<br />Available for numeric datatypes.<br />Stored as `column_name.Range` in the table.
+`RANGE` | Encrypt with Order Preserving Encoding (Versions 0.3.3 and above).<br />Searchable, for equals, less than / greater than (equals) matches.<br />Available for numeric datatypes.<br />Stored as `column_name.Range` in the table.
 `WILDCARD` | Encrypt with wildcard indexes.<br />Used with the `LIKE` operator.<br />Available only for string datatypes, except `TEXT` or `BLOB`.<br />Stored as `column_name.Wildcard` in the table.<br />NOTE: `WILDCARD` search uses full-text search in the backend, with significant performance degradation, and thus not recommended for databases with intensive workloads.
 
 * A single column can be encrypted with multiple encryption schemes, or none. Columns encrypted with multiple encryption schemes will take up more space in the encrypted database. Columns without any encryption schemes are stored as plaintext.
@@ -14,7 +14,7 @@ Encryption Scheme | Description
 ## Support Matrix
 Operation | `STORE` | `SEARCH` | `ADDITION` | `MULTIPLICATION` | `RANGE` | `WILDCARD`
 --- | --- | --- | --- | --- | --- | ---
-`=` | - | O | - | - | - | -
+`=` | - | O | - | - | O | -
 `+` | - | - | O | - | - | -
 `-` | - | - | O | - | - | -
 `*` | - | - | - | O | - | -
@@ -29,5 +29,5 @@ Operation | `STORE` | `SEARCH` | `ADDITION` | `MULTIPLICATION` | `RANGE` | `WILD
 `AVG()` | - | - | O | - | - | -
 `MIN()` | - | - | - | - | O | -
 `MAX()` | - | - | - | - | O | -
-* 'O' signifies required encryption scheme for the operation.
+* 'O' signifies supported operation by encryption scheme.
 * Plain-text columns support all native operations and are not restricted to the operators or functions listed here.
