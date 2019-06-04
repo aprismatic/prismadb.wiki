@@ -32,5 +32,6 @@
     1. [UPDATE KEYS](Native-Commands#update-keys)
     1. [ENCRYPT](Native-Commands#encrypt)
     1. [DECRYPT](Native-Commands#decrypt)
+    1. [SAVE OPETREE](Native-Commands#save-opetree)
     1. [REBALANCE OPETREE](Native-Commands#rebalance-opetree)
     1. [REGISTER USER](Native-Commands#register-user-mysql-only)
