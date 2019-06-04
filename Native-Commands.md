@@ -52,9 +52,20 @@ PRISMADB DECRYPT column [STATUS]
 ```
 PRISMADB DECRYPT Product.Price;
 ```
+## SAVE OPETREE
+The Order Preserving Encoding (OPE) tree will be saved in the database for restoration on proxy restarts.
+```
+PRISMADB SAVE OPETREE
+```
+* The OPE tree is saved in a new table named `prismadb_opetree`.
+* Execution of the `REBALANCE OPETREE` command will perform this action as well.
+#### Examples
+```
+PRISMADB SAVE OPETREE;
+```
 
 ## REBALANCE OPETREE
-The Order Preserving Encoding (OPE) tree will be re-balanced for performance, and updated in the database.
+The Order Preserving Encoding (OPE) tree will be re-balanced for performance, and saved in the database.
 ```
 PRISMADB REBALANCE OPETREE [WITH VALUES (numeric_literal,...)] [STATUS]
 ```
