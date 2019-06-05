@@ -14,20 +14,20 @@ Encryption Scheme | Description
 ## Support Matrix
 Operation | `STORE` | `SEARCH` | `ADDITION` | `MULTIPLICATION` | `RANGE` | `WILDCARD`
 --- | --- | --- | --- | --- | --- | ---
-`=` | - | O | - | - | O | -
-`+` | - | - | O | - | - | -
-`-` | - | - | O | - | - | -
-`*` | - | - | - | O | - | -
-`/` | - | - | - | O | - | -
-`<` | - | - | - | - | O | -
-`>` | - | - | - | - | O | -
-`<=` | - | - | - | - | O | -
-`>=` | - | - | - | - | O | -
-`LIKE` | - | - | - | - | - | O
-`SUM()` | - | - | O | - | - | -
+`=` | - | ⚪ | - | - | ⚪ | -
+`+` | - | - | ⚪ | - | - | -
+`-` | - | - | ⚪ | - | - | -
+`*` | - | - | - | ⚪ | - | -
+`/` | - | - | - | ⚪ | - | -
+`<` | - | - | - | - | ⚪ | -
+`>` | - | - | - | - | ⚪ | -
+`<=` | - | - | - | - | ⚪ | -
+`>=` | - | - | - | - | ⚪ | -
+`LIKE` | - | - | - | - | - | ⚪
+`SUM()` | - | - | ⚪ | - | - | -
 `COUNT()` | - | - | - | - | - | -
-`AVG()` | - | - | O | - | - | -
-`MIN()` | - | - | - | - | O | -
-`MAX()` | - | - | - | - | O | -
-* 'O' signifies supported operation by encryption scheme.
+`AVG()` | - | - | ⚪ | - | - | -
+`MIN()` | - | - | - | - | ⚪ | -
+`MAX()` | - | - | - | - | ⚪ | -
+* '⚪' signifies supported operation by encryption scheme.
 * Plain-text columns support all native operations and are not restricted to the operators or functions listed here.
