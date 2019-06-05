@@ -1,3 +1,12 @@
+### 05-06-2019
+Database | Version
+--- | ---
+MySQL | 0.3.3.69
+SQL Server | 0.3.3.94
+PostgreSQL | 0.3.3.31
+* [CHG] Deterministic searching using `Range` when available, resulting in exponentially faster `SELECT`s, with speed increases anywhere from 2x to 200x for compatible queries.
+* [CHG] Multi-threaded encryption updates, resulting in speed increases of `UPDATE KEYS`, `ENCRYPT`, etc. commands up to 20x.
+
 ### 31-05-2019
 Database | Version
 --- | ---
