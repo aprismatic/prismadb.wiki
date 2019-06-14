@@ -6,7 +6,7 @@
 #### SQL Server Repository (Trial builds): [`aprismatic/prismadb-proxy-mssql-trial`](https://hub.docker.com/r/aprismatic/prismadb-proxy-mssql-trial)
 #### PostgreSQL Repository (Trial builds): [`aprismatic/prismadb-proxy-postgres-trial`](https://hub.docker.com/r/aprismatic/prismadb-proxy-postgres-trial)
 
-##### NOTE: Trial versions of the Prisma/DB Proxy have settings import/export disabled.
+> NOTE: Trial versions of the Prisma/DB Proxy have settings import/export disabled.
 
 Tag | Description
 --- | ---
