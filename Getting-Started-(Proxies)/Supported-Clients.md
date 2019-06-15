@@ -1,7 +1,7 @@
 ## MySQL
 Client |  URL | Supported
 --- | --- | ---
-MySQL CLI | | Yes
+MySQL CLI | https://dev.mysql.com/doc/refman/8.0/en/mysql.html | Yes
 MySQL Shell | https://dev.mysql.com/downloads/shell/ | Yes
 HeidiSQL | https://www.heidisql.com/ | Yes
 pymysql | https://pymysql.readthedocs.io/en/latest/ | Yes
@@ -21,6 +21,7 @@ HeidiSQL | https://www.heidisql.com/ | No
 ## PostgreSQL
 Client |  URL | Supported
 --- | --- | ---
+Psql | https://www.postgresql.org/docs/current/app-psql.html | Yes
 .NET Npgsql | https://www.npgsql.org/ | Yes*
 HeidiSQL | https://www.heidisql.com/ | Partial
 
