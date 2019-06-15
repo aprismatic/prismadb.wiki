@@ -32,7 +32,7 @@ docker run -d -p 4000:4000 `
     -e DataSource=${svrip},1433 `
     -e InitialCatalog=testdb `
     --name PrismaDB_SQL_Server_Proxy `
-    aprismatic.azurecr.io/prismadb-proxy-mssql:win-sac2016
+    aprismatic.azurecr.io/prismadb-proxy-mssql:win-1809
 
 $proxyip = docker inspect `
             --format='{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' `
