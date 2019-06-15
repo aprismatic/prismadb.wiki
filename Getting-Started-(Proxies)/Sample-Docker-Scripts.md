@@ -1,4 +1,4 @@
-## MySQL Server with Prisma/DB Proxy on Linux (Linux Shell)
+## MySQL Server with Prisma/DB Proxy on Linux (Linux Bash)
 ```Shell
 docker run -d -p 3306:3306 \
     -e MYSQL_ROOT_PASSWORD=toor \
@@ -40,3 +40,5 @@ $proxyip = docker inspect `
 
 Write-Host -Foreground "green" "SQL Server Proxy is at $proxyip,4000"
 ```
+
+More scripts are available here: https://github.com/PrismaDB/PrismaDB/tree/master/sample-scripts
