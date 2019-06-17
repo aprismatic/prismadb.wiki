@@ -71,7 +71,7 @@ PRISMADB REBALANCE OPETREE [WITH VALUES (numeric_literal,...)] [STATUS]
 ```
 * This command executes asynchronously in the background for proxy containers.
 * If the optional `[STATUS]` is appended to the command, Prisma/DB will return a result table with the current progress of the command.
-* If the optional `[WITH VALUES (numeric_literal,...)]` is defined, Prisma/DB add those values to the OPE tree before rebalancing.
+* If the optional `[WITH VALUES (numeric_literal,...)]` is defined, Prisma/DB will add those values to the OPE tree before rebalancing.
 * For more information on `numeric_literal`, refer to [Language Structure - Literal Values (MySQL)](Language-Structure#mysql) or [Language Structure - Literal Values (SQL Server)](Language-Structure#sql-server)
 #### Examples
 ```
