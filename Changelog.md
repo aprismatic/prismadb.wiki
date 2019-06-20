@@ -8,7 +8,7 @@ PostgreSQL | 0.3.3.36
 <br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/91
 * [Added] Support for `CREATE INDEX`.
 <br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/100
-* [Added] Proper parsing/construction of escape characters for MySQL.
+* [Fixed] Proper parsing/construction of escape characters for MySQL.
 <br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/101
 
 ### 13-06-2019
