@@ -7,7 +7,8 @@ create_definition:
     column column_definition
 
 column_definition:
-    data_type [encryption_option] [NOT NULL | NULL] [default_increment_option] [PRIMARY KEY]
+    data_type [encryption_option] [NOT NULL | NULL]
+    [default_increment_option] [PRIMARY KEY]
 
 encryption_option:
     ENCRYPTED [FOR (encryption_type,...)]
@@ -56,7 +57,8 @@ create_definition:
     column column_definition
 
 column_definition:
-    data_type [encryption_option] [NOT NULL | NULL] [default_increment_option] [PRIMARY KEY]
+    data_type [encryption_option] [NOT NULL | NULL]
+    [default_increment_option] [PRIMARY KEY]
 
 encryption_option:
     ENCRYPTED [FOR (encryption_type,...)]
@@ -103,7 +105,8 @@ create_definition:
     column column_definition
 
 column_definition:
-    data_type [encryption_option] [NOT NULL | NULL] [default_option] [PRIMARY KEY]
+    data_type [encryption_option] [NOT NULL | NULL]
+    [default_option] [PRIMARY KEY]
 
 encryption_option:
     ENCRYPTED [FOR (encryption_type,...)]
