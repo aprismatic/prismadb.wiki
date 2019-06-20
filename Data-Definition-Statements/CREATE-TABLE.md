@@ -7,13 +7,13 @@ create_definition:
     column column_definition
 
 column_definition:
-    data_type [encryption_option] [NOT NULL | NULL] [default_increment_option]
+    data_type [encryption_option] [NOT NULL | NULL] [default_increment_option] [PRIMARY KEY]
 
 encryption_option:
     ENCRYPTED [FOR (encryption_type,...)]
 
 default_increment_option:
-    DEFAULT default_value | AUTO_INCREMENT PRIMARY KEY
+    DEFAULT default_value | AUTO_INCREMENT
 ```
 * For more information on `table`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
 * For more information on `column`, refer to [Language Structure - Schema Object Names (MySQL)](Language-Structure#mysql-1)
@@ -56,7 +56,7 @@ create_definition:
     column column_definition
 
 column_definition:
-    data_type [encryption_option] [NOT NULL | NULL] [default_increment_option]
+    data_type [encryption_option] [NOT NULL | NULL] [default_increment_option] [PRIMARY KEY]
 
 encryption_option:
     ENCRYPTED [FOR (encryption_type,...)]
@@ -103,7 +103,7 @@ create_definition:
     column column_definition
 
 column_definition:
-    data_type [encryption_option] [NOT NULL | NULL] [default_option]
+    data_type [encryption_option] [NOT NULL | NULL] [default_option] [PRIMARY KEY]
 
 encryption_option:
     ENCRYPTED [FOR (encryption_type,...)]
