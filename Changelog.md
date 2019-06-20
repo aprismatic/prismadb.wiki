@@ -1,3 +1,16 @@
+### 20-06-2019
+Database | Version
+--- | ---
+MySQL | 0.3.3.74
+SQL Server | 0.3.3.101
+PostgreSQL | 0.3.3.36
+* [Added] Support for `PRIMARY KEY`.
+<br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/91
+* [Added] Support for `CREATE INDEX`.
+<br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/100
+* [Added] Proper parsing/construction of escape characters for MySQL.
+<br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/101
+
 ### 13-06-2019
 Database | Version
 --- | ---
