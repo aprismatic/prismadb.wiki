@@ -24,6 +24,7 @@ The current version of this wiki is compatible with **version 0.3.x.x** of Prism
     1. [Support Matrix](Encryption-Schemes#support-matrix)
 1. Data Definition Statements
     1. [CREATE TABLE](CREATE-TABLE)
+    1. [CREATE INDEX](CREATE-INDEX)
     1. [ALTER TABLE](ALTER-TABLE)
     1. [DROP TABLE](DROP-TABLE)
     1. [SHOW TABLES](SHOW-TABLES)
