@@ -9,7 +9,7 @@ Aprismatic's Prisma/DB is a secure data management and processing platform with 
 
 
 # Architecture
-![alt text](architecture.png)
+![alt text](images/architecture.png)
 
 Prisma/DB implements a sophisticated encryption layer for data manipulation protocols and uses well-established database systems as a storage and processing backend.  It therefore comes in two "flavors": as a stand-alone transparent proxy server, and as a software library.  The proxy holds the private and public keys, intercepts and encrypts queries from applications, and sends them to the database server.  When the database server sends an encrypted result of the query, the proxy intercepts it, decrypts, and hands back to the application.  By fully implementing the database network protocol, Prisma/DB Proxy often does not require any changes to the application code.  The software library "flavor" can provide a tighter coupling and alleviate the unnecessary overhead but requires minor changes to the applications.
 
