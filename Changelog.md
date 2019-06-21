@@ -1,6 +1,17 @@
 ### 20-06-2019
 Database | Version
 --- | ---
+MySQL | 0.3.3.75
+SQL Server | 0.3.3.102
+PostgreSQL | 0.3.3.37
+* [Fixed] Error message for duplicate column name in `CREATE TABLE`.
+<br/>https://github.com/PrismaDB/PrismaDB/issues/4
+* [Fixed] `ALTER COLUMN` error message.
+<br/>https://github.com/PrismaDB/PrismaDB/issues/7
+
+### 20-06-2019
+Database | Version
+--- | ---
 MySQL | 0.3.3.74
 SQL Server | 0.3.3.101
 PostgreSQL | 0.3.3.36
