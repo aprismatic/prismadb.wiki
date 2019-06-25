@@ -3,12 +3,12 @@ If you would just like the simplest way to get started to try Prisma/DB, head ov
 ## 1. Setting Up
 In any deployment, there will be 2 components, the actual database server, and the Prisma/DB proxy.
 
-### 1.1. Database Server
+### 1.1 Database Server
 Prisma/DB currently supports PostgreSQL, MySQL, MariaDB, CockroachDB and Microsoft SQL Server. If you already have a running installation of any of those databases, you will not need to do anything else for the database server component.
 
 However, if you would like to use homomorphic encryption schemes such as `ADDITION` and `MULTIPLICATION`, the database server needs to have Prisma/DB's custom user-defined functions (UDF) installed (except for Microsoft SQL Server, as Prisma/DB can dynamically create those UDFs). The easiest way to get a database server running with Prisma/DB's UDFs is to use our [supporting Docker images](Docker-Images#supporting-images). Sample scripts to get the database server up and running are available in our [code section](https://github.com/PrismaDB/PrismaDB/tree/master/sample-scripts), for example, [this is a script for PostgreSQL](https://github.com/PrismaDB/PrismaDB/blob/master/sample-scripts/postgres/bash/basic/run-db.sh).
 
-### 1.2. Prisma/DB Proxy
+### 1.2 Prisma/DB Proxy
 Depending on your database server, you would need to use the appropriate build of the Prisma/DB proxy. For example, if your database is MySQL, you will use the MySQL build, and if your database is CockroachDB, you will use the PostgreSQL build. For easy deployment, Prisma/DB proxies are packaged as Docker images, with the full list [here](Docker-Images). Trial builds are publicly available, but have settings importing and exporting disabled.
 
 Sample scripts to get the Prisma/DB proxy up and running are available in our [code section](https://github.com/PrismaDB/PrismaDB/tree/master/sample-scripts), for example, [this is a script for PostgreSQL](https://github.com/PrismaDB/PrismaDB/blob/master/sample-scripts/postgres/bash/basic/run-proxy.sh). Full set of configuration options are available [here](Configuration-Options) to customize the behavior of the proxy.
@@ -36,23 +36,23 @@ As Prisma/DB aims to be as transparent as possible, the data manipulation langua
 
 ## 5. Maintenance
 
-### 5.1. Exporting Settings
+### 5.1 Exporting Settings
 The [`PRISMADB EXPORT SETTINGS`](Native-Commands#export-settings) command exports the database schema and encryption keys into a JSON file. If you are running the Prisma/DB proxy in a Docker container, you will then need to extract the file from the container using the `docker cp` Docker command. This settings JSON file will be needed the next time the Prisma/DB proxy is started up.
 
-### 5.2. Performance
+### 5.2 Performance
 To improve performance when performing searches and comparison operations, it is recommended to [create indexes](CREATE-INDEX) on those columns.
 
 Only use the `WILDCARD` encryption scheme when absolutely necessary. It uses full-text search in the backend, and comes with significant performance degradation.
 
-### 5.3. Order Preserving Encoding Tree
+### 5.3 Order Preserving Encoding Tree
 If the `RANGE` encryption scheme is used anywhere in the schema, an Order Preserving Encoding (OPE) binary tree will be utilized. This tree has a maximum height of 63 nodes, and once that height is reached, you will be unable to insert any more rows/values into the database. Therefore, a [`PRISMADB REBALANCE OPETREE` command](Native-Commands#rebalance-opetree) needs to be performed from time to time.
 
 If you are inserting a lot of consecutively increasing/decreasing values into a column with `RANGE` encryption, you may reach the maximum tree height very easily. In such scenarios, you may execute a [`PRISMADB REBALANCE OPETREE WITH VALUES(...)` command](Native-Commands#rebalance-opetree) to seed the OPE tree first before inserting the data.
 
 Rebalancing of the OPE tree is time consuming, and will introduce downtime as the entire database is updated. Therefore, the command should be scheduled during maintenance periods.
 
-### 5.4. Changing Encryption Schemes
+### 5.4 Changing Encryption Schemes
 The [`PRISMADB ENCRYPT`](Native-Commands#encrypt) and [`DECRYPT`](Native-Commands#decrypt) commands encrypts and decrypts a column respectively. If you want to change the encryption of a column, currently the only way is to perform an `ENCRYPT`, followed by a `DECRYPT` command. This can be a time consuming process, depending on number of records. and will introduce downtime for the affected column. Therefore, this command should be scheduled during maintenance periods.
 
-### 5.5. Changing Encryption Keys
+### 5.5 Changing Encryption Keys
 To change the encryption keys, you will need to perform a [`PRISMADB UPDATE KEYS`](Native-Commands#update-keys) command. Prisma/DB will generate a new set of keys, and re-encrypt all of the columns in the database. This is a very time consuming process, and will introduce downtime as the entire database is updated. Therefore, this command should be scheduled during maintenance periods.
