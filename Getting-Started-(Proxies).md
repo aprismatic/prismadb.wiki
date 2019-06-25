@@ -54,5 +54,5 @@ Rebalancing of the OPE tree is time consuming, and will introduce downtime as th
 ### 5.4. Changing Encryption Schemes
 The [`PRISMADB ENCRYPT`](Native-Commands#encrypt) and [`DECRYPT`](Native-Commands#decrypt) commands encrypts and decrypts a column respectively. If you want to change the encryption of a column, currently the only way is to perform an `ENCRYPT`, followed by a `DECRYPT` command. This can be a time consuming process, depending on number of records. and will introduce downtime for the affected column. Therefore, this command should be scheduled during maintenance periods.
 
-### 5.5. Changing of Encryption Keys
-To change the encryption keys, you perform a [`PRISMADB UPDATE KEYS`](Native-Commands#update-keys) command. Prisma/DB will generate a new set of keys, and re-encrypt all of the columns in the database. This is a very time consuming process, and will introduce downtime as the entire database is updated. Therefore, this command should be scheduled during maintenance periods.
+### 5.5. Changing Encryption Keys
+To change the encryption keys, you will need to perform a [`PRISMADB UPDATE KEYS`](Native-Commands#update-keys) command. Prisma/DB will generate a new set of keys, and re-encrypt all of the columns in the database. This is a very time consuming process, and will introduce downtime as the entire database is updated. Therefore, this command should be scheduled during maintenance periods.
