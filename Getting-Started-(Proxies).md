@@ -15,7 +15,7 @@ Sample scripts to get the Prisma/DB proxy up and running are available in our [c
 
 
 ## 2. First Start
-You may now login to the Prisma/DB proxy using any credentials that matches those in the actual database server. Do note that certain actions (e.g. `PRISMADB...` commands) can only executed by the administrative user. The administrative user is the database's root user (e.g. `sa` for SQL Server) by default, but can be changed with the [configuration options](Configuration-Options) in step 1.
+You may now login to the Prisma/DB proxy with a [client](Supported-Clients) of your choice using any credentials that matches those in the actual database server. Do note that certain actions (e.g. `PRISMADB...` commands) can only executed by the administrative user. The administrative user is the database's root user (e.g. `sa` for SQL Server) by default, but can be changed with the [configuration options](Configuration-Options) in step 1.
 
 ### 2.1 If you are running the MySQL version of Prisma/DB Proxy
 Due to how the MySQL protocol is designed, the Primsa/DB proxy is unable to obtain the user's password from the client during authentication. Therefore, on first start, you will need to tell the proxy what are the credentials that it will be authenticating with. To do this, login to the proxy using the following credentials: username=`init`, password=`init` as how you would a normal user, and perform the [`REGISTER USER`](Native-Commands#register-user-mysql-only) command for your intended user. You can now logout, and log back in as the intended user. For security reasons, once a user has been registered, the `init/init` credentials is immediately disabled by the proxy.
