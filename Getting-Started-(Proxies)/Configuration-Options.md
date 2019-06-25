@@ -18,6 +18,8 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-p` | `Password` | Password that matches the username. | No |
 `-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `3306`
 `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
+`-cv` | `ConsoleVerbose` | Verbosity of console logging. | No | `15`
+`-fv` | `LogFileVerbose` | Verbosity of file logging. | No | `0`
 `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `root`
 
@@ -29,6 +31,8 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `1433`
 `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
 `-n` | `ServerName` | Name of proxy server to display to clients. | No | `Prisma/DB Proxy`
+`-cv` | `ConsoleVerbose` | Verbosity of console logging. | No | `15`
+`-fv` | `LogFileVerbose` | Verbosity of file logging. | No | `0`
 `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `sa`
 
@@ -40,6 +44,31 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-d` | `Database` | Name of the database to use. | No |
 `-l` | `ListenPort` | Local port, on which the proxy will listen. | No | `5432`
 `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
+`-cv` | `ConsoleVerbose` | Verbosity of console logging. | No | `15`
+`-fv` | `LogFileVerbose` | Verbosity of file logging. | No | `0`
 `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `postgres`
 `-cc` | `CockroachMode` | Enables CockroachDB compatibility mode for connecting to a CockroachDB server. | No | `false`
+
+## Logging
+### Verbosity Values
+The parameters for console & log file verbosity are bitwise OR operations of the listed values below.
+For example, to log `SERVER_ERROR` and `SERVER_DEBUG` to a file, the resulting parameter value is `18`.
+To not log anything to the ouput, set the value to `0`.
+
+Message Types | Value
+--- | --- 
+`SERVER_FATAL` | `1`
+`SERVER_ERROR` | `2`
+`SERVER_WARN` | `4`
+`SERVER_INFO` | `8`
+`SERVER_DEBUG` | `16`
+`SERVER_TRACE` | `32`
+`QUERY_ERROR` | `64`
+`QUERY_RECEIVED` | `128`
+`QUERY_PARSED` | `256`
+`QUERY_EXECUTED` | `512`
+`QUERY_RESPONSE` | `1024`
+
+### Log File Behaviour
+If logging to file is enabled, logs will be stored in the `/logs/` folder, relative to the location of the Prisma/DB executable. The logs rotate every day, and logs for the past 30 days are kept. The current active log is saved as `log.txt`, while history logs have the date appended to the filename. There is currently no option to change the behaviour of file logging.

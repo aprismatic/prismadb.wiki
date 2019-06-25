@@ -13,21 +13,12 @@ Tag | Description
 `latest` |  Same as `alpine`
 `alpine` | Latest Linux Alpine build
 `win-1809` | Latest Windows Server 1809 build
-`debug` | Same as `debug-alpine`
-`debug-alpine` | Latest Linux Alpine build with query & response console output
-`debug-win-1809` | Latest Windows Server 1809 build with query & response console output
 `x.x` | Same as `x.x-alpine`
 `x.x-alpine` | Latest `major.minor` version Linux Alpine build
 `x.x-win-1809` | Latest `major.minor` version Windows Server 1809 build
-`x.x-debug` | Same as `x.x-debug-alpine`
-`x.x-debug-alpine` | Latest `major.minor` version Linux Alpine build with query & response console output
-`x.x-debug-win-1809` | Latest `major.minor` version Windows Server 1809 build with query & response console output
 `x.x.x.x` | Same as `x.x.x.x-alpine`
 `x.x.x.x-alpine` | Exact version of Linux Alpine build
 `x.x.x.x-win-1809` | Exact version of Windows Server 1809 build
-`x.x.x.x-debug` | Same as `x.x.x.x-debug-alpine`
-`x.x.x.x-debug-alpine` | Exact version of Linux Alpine build with query & response console output
-`x.x.x.x-debug-win-1809` | Exact version of Windows Server 1809 build with query & response console output
 
 
 ## Supporting Images

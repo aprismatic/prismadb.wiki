@@ -1,3 +1,13 @@
+### 25-06-2019
+Database | Version
+--- | ---
+MySQL | 0.3.4.80
+SQL Server | 0.3.4.105
+PostgreSQL | 0.3.4.40
+* [Added] Configurable logging targets (console & file) with verbosity filters for proxies.
+<br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/72
+* [Removed] Debug Docker images are not built anymore.
+
 ### 22-06-2019
 Database | Version
 --- | ---
