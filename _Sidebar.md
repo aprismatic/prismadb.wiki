@@ -2,7 +2,6 @@
 1. [Home](https://github.com/PrismaDB/PrismaDB/wiki)
 1. [Changelog](Changelog)
 1. [Getting Started (Proxies)](Getting-Started-(Proxies))
-    1. [Quick Start](Quick-Start)
     1. [Configuration Options](Configuration-Options)
     1. [Sample Docker Scripts](Sample-Docker-Scripts)
     1. [Supported Clients](Supported-Clients)
