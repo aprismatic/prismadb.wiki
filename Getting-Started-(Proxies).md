@@ -22,7 +22,7 @@ Due to how the MySQL protocol is designed, the Primsa/DB proxy is unable to obta
 
 
 ## 3. Creating Tables
-Now that you are logged in through the proxy, you may proceed to create your schema. Prisma/DB currently supports a subset of the SQL language of each database. Using our [`CREATE TABLE` syntax](CREATE-TABLE), you can create tables similar to how you would usually, but with the inclusion of encryption options.
+Now that you are logged in through the proxy, you may proceed to create your schema. Prisma/DB currently supports a subset of the SQL language of each database. Using our [`CREATE TABLE`](CREATE-TABLE) syntax, you can create tables similar to how you would usually, but with the inclusion of encryption options.
 
 ### 3.1 Choosing Encryption Schemes
 Prisma/DB has multiple [encryption schemes](Encryption-Schemes) available, all of which has different purposes, and have their respective pros and cons. For example, if you need to perform computation over numeric columns, you will need to encrypt those columns with `ADDITION` and `MULTIPLICATION`. If performance is your priority, and you do not require any other features, you should choose `STORE` (AES).
@@ -45,9 +45,9 @@ To improve performance when performing searches and comparison operations, it is
 Only use the `WILDCARD` encryption scheme when absolutely necessary. It uses full-text search in the backend, and comes with significant performance degradation.
 
 ### 5.3 Order Preserving Encoding Tree
-If the `RANGE` encryption scheme is used anywhere in the schema, an Order Preserving Encoding (OPE) binary tree will be utilized. This tree has a maximum height of 63 nodes, and once that height is reached, you will be unable to insert any more rows/values into the database. Therefore, a [`PRISMADB REBALANCE OPETREE` command](Native-Commands#rebalance-opetree) needs to be performed from time to time.
+If the `RANGE` encryption scheme is used anywhere in the schema, an Order Preserving Encoding (OPE) binary tree will be utilized. This tree has a maximum height of 63 nodes, and once that height is reached, you will be unable to insert any more rows/values into the database. Therefore, a [`PRISMADB REBALANCE OPETREE`](Native-Commands#rebalance-opetree) command needs to be performed from time to time.
 
-If you are inserting a lot of consecutively increasing/decreasing values into a column with `RANGE` encryption, you may reach the maximum tree height very easily. In such scenarios, you may execute a [`PRISMADB REBALANCE OPETREE WITH VALUES(...)` command](Native-Commands#rebalance-opetree) to seed the OPE tree first before inserting the data.
+If you are inserting a lot of consecutively increasing/decreasing values into a column with `RANGE` encryption, you may reach the maximum tree height very easily. In such scenarios, you may execute a [`PRISMADB REBALANCE OPETREE WITH VALUES(...)`](Native-Commands#rebalance-opetree) command to seed the OPE tree first before inserting the data.
 
 Rebalancing of the OPE tree is time consuming, and will introduce downtime as the entire database is updated. Therefore, the command should be scheduled during maintenance periods.
 
