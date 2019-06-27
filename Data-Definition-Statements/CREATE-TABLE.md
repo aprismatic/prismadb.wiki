@@ -23,7 +23,7 @@ default_increment_option:
 * Encryption of columns with `default_value` is currently not supported.
 * For more information on `encryption_type`, refer to [Encryption Schemes](Encryption-Schemes)
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
-* Currently, `AUTO_INCREMENT` must be paired with  the `PRIMARY KEY` attribute, due to MySQL's restrictions on auto incrementing columns. Future releases will support key attributes to be defined separately.
+* Encryption of columns with primary key constraints are not supported.
 * Encryption of auto incrementing columns are not supported.
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
 #### Examples
@@ -74,6 +74,7 @@ default_increment_option:
 * For more information on `encryption_type`, refer to [Encryption Schemes](Encryption-Schemes)
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 * Currently, only `IDENTITY(1,1)` (seed of 1, increment by 1) incrementing property is supported. Future releases will support customizable seed and increment values.
+* Encryption of columns with primary key constraints are not supported.
 * Encryption of auto incrementing columns are not supported.
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
 #### Examples
@@ -121,6 +122,7 @@ default_increment_option:
 * Encryption of columns with `default_value` is currently not supported.
 * For more information on `encryption_type`, refer to [Encryption Schemes](Encryption-Schemes)
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
+* Encryption of columns with primary key constraints are not supported.
 * Encryption of auto incrementing (`SERIAL`) columns are not supported.
 * If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
 #### Examples
