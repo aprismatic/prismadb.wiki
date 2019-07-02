@@ -21,7 +21,7 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-cv` | `ConsoleVerbose` | Verbosity of console logging. | No | `15`
 `-fv` | `LogFileVerbose` | Verbosity of file logging. | No | `0`
 `-sc` | `SslCertPath` | Path to X.509 certificate in PKCS #12 format to enable SSL (*.pfx). | No |
-`-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
+`-kf` | `KeyfilePath` | Path to the JSON file with Prisma/DB encryption keys. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `root`
 
 ## SQL Server
@@ -34,7 +34,7 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-n` | `ServerName` | Name of proxy server to display to clients. | No | `Prisma/DB Proxy`
 `-cv` | `ConsoleVerbose` | Verbosity of console logging. | No | `15`
 `-fv` | `LogFileVerbose` | Verbosity of file logging. | No | `0`
-`-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
+`-kf` | `KeyfilePath` | Path to the JSON file with Prisma/DB encryption keys. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `sa`
 
 ## PostgreSQL
@@ -48,7 +48,7 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-cv` | `ConsoleVerbose` | Verbosity of console logging. | No | `15`
 `-fv` | `LogFileVerbose` | Verbosity of file logging. | No | `0`
 `-sc` | `SslCertPath` | Path to X.509 certificate in PKCS #12 format to enable SSL (*.pfx). | No |
-`-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
+`-kf` | `KeyfilePath` | Path to the JSON file with Prisma/DB encryption keys. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `postgres`
 `-cc` | `CockroachMode` | Enables CockroachDB compatibility mode for connecting to a CockroachDB server. | No | `false`
 
