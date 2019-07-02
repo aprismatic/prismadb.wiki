@@ -28,7 +28,7 @@
     1. [UPDATE](UPDATE)
     1. [DELETE](DELETE)
 1. [Native Commands](Native-Commands)
-    1. [EXPORT SETTINGS](Native-Commands#export-settings)
+    1. [EXPORT KEYS](Native-Commands#export-keys)
     1. [UPDATE KEYS](Native-Commands#update-keys)
     1. [ENCRYPT](Native-Commands#encrypt)
     1. [DECRYPT](Native-Commands#decrypt)
