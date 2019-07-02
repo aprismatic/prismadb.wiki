@@ -1,3 +1,11 @@
+### 03-07-2019
+Database | Version
+--- | ---
+MySQL | 0.3.5.84
+SQL Server | 0.3.5.109
+PostgreSQL | 0.3.5.44
+* [Fixed] Schema column order stored in database is now maintained after `ENCRYPT` and `DECRYPT` commands.
+
 ### 02-07-2019
 Database | Version
 --- | ---
