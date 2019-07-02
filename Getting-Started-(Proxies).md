@@ -68,5 +68,5 @@ Currently, the OPE tree cannot sync between multiple instances, therefore, if mu
 If a shutdown is planned, it is recommended to save the OPE tree with the [`PRISMADB SAVE OPETREE`](Native-Commands#save-opetree) command, as the OPE tree resides in the memory during normal operation. This command will save the OPE tree to the database for persistent storage, and when the proxy is started up again, it will load the tree from the database automatically.
 
 
-## 5. Subsequent Starts
+## 6. Subsequent Starts
 On subsequent start ups, the encryption keys will need to be imported into the proxy so that data can be encrypted and decrypted correctly. This can be done by setting the [configuration option](Configuration-Options) for the settings file path. For example, [this is a script for PostgreSQL](https://github.com/PrismaDB/PrismaDB/blob/master/sample-scripts/postgres/bash/advanced/run-proxy.sh). All other settings such as the database schema and OPE tree, will be loaded from the database automatically on the first query.
