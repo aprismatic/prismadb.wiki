@@ -1,14 +1,14 @@
 Native commands control the operation of the Prisma/DB proxy, and is only executable by the administrative user defined in the environment variables / command line option / settings file.
 
-## EXPORT SETTINGS
-The database schema and encryption keys will be saved to the specified `file_uri`.
+## EXPORT KEYS
+The database encryption keys will be saved to the specified `file_uri`.
 ```
-PRISMADB EXPORT SETTINGS TO file_uri
+PRISMADB EXPORT KEYS TO file_uri
 ```
 * `file_uri` is a string literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
 #### Examples
 ```
-PRISMADB EXPORT SETTINGS TO '/home/user/settings.json';
+PRISMADB EXPORT KEYS TO '/home/user/keys.json';
 ```
 
 ## UPDATE KEYS
