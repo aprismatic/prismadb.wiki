@@ -57,7 +57,7 @@ The Order Preserving Encoding (OPE) tree will be saved in the database for resto
 ```
 PRISMADB SAVE OPETREE
 ```
-* The OPE tree is saved in a new table named `prismadb_opetree`.
+* The OPE tree is saved in a new table named `PrismaDB_OpeTree`.
 * Execution of the `REBALANCE OPETREE` command will perform this action as well.
 #### Examples
 ```
@@ -76,6 +76,31 @@ PRISMADB REBALANCE OPETREE [WITH VALUES (numeric_literal,...)] [STATUS]
 #### Examples
 ```
 PRISMADB REBALANCE OPETREE WITH VALUES (20, 50, 100);
+```
+
+## LOAD OPETREE
+The Order Preserving Encoding (OPE) tree will be loaded from the database.
+```
+PRISMADB LOAD OPETREE
+```
+* The OPE tree is loaded from the table named `PrismaDB_OpeTree`.
+* The OPE tree is also automatically loaded from the table named `PrismaDB_OpeTree` on the first query of every startup of the Prisma/DB proxy.
+#### Examples
+```
+PRISMADB LOAD OPETREE;
+```
+
+## LOAD SCHEMA
+The database schema will be loaded from the database.
+```
+PRISMADB LOAD SCHEMA
+```
+* The database schema is loaded from the table named `PrismaDB_Schema`.
+* The database schema is automatically saved to the table named `PrismaDB_Schema` when a change is made to the schema.
+* The database schema is also automatically loaded from the table named `PrismaDB_Schema` on the first query of every startup of the Prisma/DB proxy.
+#### Examples
+```
+PRISMADB LOAD SCHEMA;
 ```
 
 ## REGISTER USER (MySQL Only)

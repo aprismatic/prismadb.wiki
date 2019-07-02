@@ -1,3 +1,16 @@
+### 02-07-2019
+Database | Version
+--- | ---
+MySQL | 0.3.5.82
+SQL Server | 0.3.5.107
+PostgreSQL | 0.3.5.42
+* [Added] Saving and loading of schema to/from database.
+<br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/93
+* [Fixed] Improved error messages.
+<br/>https://github.com/PrismaDB/PrismaDB/issues/14
+<br/>https://github.com/PrismaDB/PrismaDB/issues/21
+<br/>https://github.com/PrismaDB/PrismaDB/issues/26
+
 ### 25-06-2019
 Database | Version
 --- | ---

@@ -36,23 +36,37 @@ As Prisma/DB aims to be as transparent as possible, the data manipulation langua
 
 ## 5. Maintenance
 
-### 5.1 Exporting Settings
-The [`PRISMADB EXPORT SETTINGS`](Native-Commands#export-settings) command exports the database schema and encryption keys into a JSON file. If you are running the Prisma/DB proxy in a Docker container, you will then need to extract the file from the container using the `docker cp` Docker command. This settings JSON file will be needed the next time the Prisma/DB proxy is started up.
+### 5.1 Exporting settings
+The [`PRISMADB EXPORT SETTINGS`](Native-Commands#export-settings) command exports the encryption keys into a JSON file for safekeeping. If you are running the Prisma/DB proxy in a Docker container, you will then need to extract the file from the container using the `docker cp` Docker command. This settings JSON file will be needed the next time the Prisma/DB proxy is started up.
 
 ### 5.2 Performance
 To improve performance when performing searches and comparison operations, it is recommended to [create indexes](CREATE-INDEX) on those columns.
 
 Only use the `WILDCARD` encryption scheme when absolutely necessary. It uses full-text search in the backend, and comes with significant performance degradation.
 
-### 5.3 Order Preserving Encoding Tree
+### 5.3 Order preserving encoding tree
 If the `RANGE` encryption scheme is used anywhere in the schema, an Order Preserving Encoding (OPE) binary tree will be utilized. This tree has a maximum height of 63 nodes, and once that height is reached, you will be unable to insert any more rows/values into the database. Therefore, a [`PRISMADB REBALANCE OPETREE`](Native-Commands#rebalance-opetree) command needs to be performed from time to time.
 
 If you are inserting a lot of consecutively increasing/decreasing values into a column with `RANGE` encryption, you may reach the maximum tree height very easily. In such scenarios, you may execute a [`PRISMADB REBALANCE OPETREE WITH VALUES(...)`](Native-Commands#rebalance-opetree) command to seed the OPE tree first before inserting the data.
 
 Rebalancing of the OPE tree is time consuming, and will introduce downtime as the entire database is updated. Therefore, the command should be scheduled during maintenance periods.
 
-### 5.4 Changing Encryption Schemes
+### 5.4 Changing encryption schemes
 The [`PRISMADB ENCRYPT`](Native-Commands#encrypt) and [`DECRYPT`](Native-Commands#decrypt) commands encrypts and decrypts a column respectively. If you want to change the encryption of a column, currently the only way is to perform an `ENCRYPT`, followed by a `DECRYPT` command. This can be a time consuming process, depending on number of records. and will introduce downtime for the affected column. Therefore, this command should be scheduled during maintenance periods.
 
-### 5.5 Changing Encryption Keys
-To change the encryption keys, you will need to perform a [`PRISMADB UPDATE KEYS`](Native-Commands#update-keys) command. Prisma/DB will generate a new set of keys, and re-encrypt all of the columns in the database. This is a very time consuming process, and will introduce downtime as the entire database is updated. Therefore, this command should be scheduled during maintenance periods.
+### 5.5 Changing encryption keys
+To change the encryption keys, you will need to perform a [`PRISMADB UPDATE KEYS`](Native-Commands#update-keys) command. Prisma/DB will generate a new set of keys, and re-encrypt all of the columns in the database. This is a very time consuming process, and will introduce downtime as the entire database is updated. Therefore, this command should be scheduled during maintenance periods. You will need to [export the keys](#51-exporting-settings) after the update keys command is completed to export the new set of encryption keys for safekeeping.
+
+### 5.6 Running multiple instances of Prisma/DB proxy
+Prisma/DB has partial support for running multiple instances of the proxy. The main considerations are sharing of the database schema, and the OPE tree.
+
+The database schema is stored in a table named `PrismaDB_Schema`. It is automatically saved when a change is made to the schema, and automatically loaded on the first query of every startup of the Prisma/DB proxy. However, while the proxies are running, and a change to the schema is made, a [`PRISMADB LOAD SCHEMA`](Native-Commands#load-schema) command would need to be executed on all other proxies to update the proxies' knowledge of the schema.
+
+Currently, the OPE tree cannot sync between multiple instances, therefore, if multiple instances is a must, `RANGE` encryption should not be used, or there may be unexpected behavior.
+
+### 5.7 Shutting down
+If a shutdown is planned, it is recommended to save the OPE tree with the [`PRISMADB SAVE OPETREE`](Native-Commands#save-opetree) command, as the OPE tree resides in the memory during normal operation. This command will save the OPE tree to the database for persistent storage, and when the proxy is started up again, it will load the tree from the database automatically.
+
+
+## 5. Subsequent Starts
+On subsequent start ups, the encryption keys will need to be imported into the proxy so that data can be encrypted and decrypted correctly. This can be done by setting the [configuration option](Configuration-Options) for the settings file path. For example, [this is a script for PostgreSQL](https://github.com/PrismaDB/PrismaDB/blob/master/sample-scripts/postgres/bash/advanced/run-proxy.sh). All other settings such as the database schema and OPE tree, will be loaded from the database automatically on the first query.

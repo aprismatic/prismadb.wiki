@@ -25,7 +25,7 @@ default_increment_option:
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 * Encryption of columns with primary key constraints are not supported.
 * Encryption of auto incrementing columns are not supported.
-* If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
+* If an auto incrementing column is not defined, Prisma/DB will create an additional `PrismaDB_RowId` column which is not visible to the user for indexing purposes.
 #### Examples
 ```
 CREATE TABLE table1
@@ -76,7 +76,7 @@ default_increment_option:
 * Currently, only `IDENTITY(1,1)` (seed of 1, increment by 1) incrementing property is supported. Future releases will support customizable seed and increment values.
 * Encryption of columns with primary key constraints are not supported.
 * Encryption of auto incrementing columns are not supported.
-* If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
+* If an auto incrementing column is not defined, Prisma/DB will create an additional `PrismaDB_RowId` column which is not visible to the user for indexing purposes.
 #### Examples
 ```
 CREATE TABLE Table1
@@ -124,7 +124,7 @@ default_increment_option:
 * If the optional `[FOR (encryption_type,...)]` in `enc_option` is omitted, the column will be encrypted with `STORE` by default.
 * Encryption of columns with primary key constraints are not supported.
 * Encryption of auto incrementing (`SERIAL`) columns are not supported.
-* If an auto incrementing column is not defined, Prisma/DB will create an additional `prismadb_rowid` column which is not visible to the user for indexing purposes.
+* If an auto incrementing column is not defined, Prisma/DB will create an additional `PrismaDB_RowId` column which is not visible to the user for indexing purposes.
 #### Examples
 ```
 CREATE TABLE table1

@@ -20,6 +20,7 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
 `-cv` | `ConsoleVerbose` | Verbosity of console logging. | No | `15`
 `-fv` | `LogFileVerbose` | Verbosity of file logging. | No | `0`
+`-sc` | `SslCertPath` | Path to X.509 certificate in PKCS #12 format to enable SSL (*.pfx). | No |
 `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `root`
 
@@ -46,6 +47,7 @@ CLI Option | JSON/Env Variable | Description | Required | Default
 `-a` | `ListenAddress` | Local IP address, on which the proxy will listen. | No | `0.0.0.0`
 `-cv` | `ConsoleVerbose` | Verbosity of console logging. | No | `15`
 `-fv` | `LogFileVerbose` | Verbosity of file logging. | No | `0`
+`-sc` | `SslCertPath` | Path to X.509 certificate in PKCS #12 format to enable SSL (*.pfx). | No |
 `-ds` | `DatabaseSettings` | Path to the JSON file with Prisma/DB database settings. | No |
 `-au` | `AdminUserId` | Username to authenticate the session with Prisma/DB administrative rights. | No | `postgres`
 `-cc` | `CockroachMode` | Enables CockroachDB compatibility mode for connecting to a CockroachDB server. | No | `false`
