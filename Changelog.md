@@ -4,7 +4,7 @@ Database | Version
 MySQL | 0.3.5.83
 SQL Server | 0.3.5.108
 PostgreSQL | 0.3.5.43
-* [Changed] `PRISMADB EXPORT SETTINGS` command is now `PRISMADB EXPORT KEYS`, as it is more representative of what the command achieves.
+* [Changed] `PRISMADB EXPORT SETTINGS` command is now `PRISMADB EXPORT KEYS`, as it is more representative of what the command achieves. Consequently, the `DatabaseSettings` environment variable is now `KeyfilePath`.
 
 ### 02-07-2019
 Database | Version
