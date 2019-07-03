@@ -9,7 +9,7 @@ Prisma/DB currently supports PostgreSQL, MySQL, MariaDB, CockroachDB and Microso
 However, if you would like to use homomorphic encryption schemes such as `ADDITION` and `MULTIPLICATION`, the database server needs to have Prisma/DB's custom user-defined functions (UDF) installed (except for Microsoft SQL Server, as Prisma/DB can dynamically create those UDFs). The easiest way to get a database server running with Prisma/DB's UDFs is to use our [supporting Docker images](Docker-Images#supporting-images). Sample scripts to get the database server up and running are available in our [code section](https://github.com/PrismaDB/PrismaDB/tree/master/sample-scripts), for example, [this is a script for PostgreSQL](https://github.com/PrismaDB/PrismaDB/blob/master/sample-scripts/postgres/bash/basic/run-db.sh).
 
 ### 1.2 Prisma/DB Proxy
-Depending on your database server, you would need to use the appropriate build of the Prisma/DB proxy. For example, if your database is MySQL, you will use the MySQL build, and if your database is CockroachDB, you will use the PostgreSQL build. For easy deployment, Prisma/DB proxies are packaged as Docker images, with the full list [here](Docker-Images). Trial builds are publicly available, but have settings importing and exporting disabled.
+Depending on your database server, you would need to use the appropriate build of the Prisma/DB proxy. For example, if your database is MySQL, you will use the MySQL build, and if your database is CockroachDB, you will use the PostgreSQL build. For easy deployment, Prisma/DB proxies are packaged as Docker images, with the full list [here](Docker-Images). Trial builds are publicly available, but have importing and exporting of encryption keys disabled.
 
 Sample scripts to get the Prisma/DB proxy up and running are available in our [code section](https://github.com/PrismaDB/PrismaDB/tree/master/sample-scripts), for example, [this is a script for PostgreSQL](https://github.com/PrismaDB/PrismaDB/blob/master/sample-scripts/postgres/bash/basic/run-proxy.sh). Full set of configuration options are available [here](Configuration-Options) to customize the behavior of the proxy.
 
@@ -36,8 +36,8 @@ As Prisma/DB aims to be as transparent as possible, the data manipulation langua
 
 ## 5. Maintenance
 
-### 5.1 Exporting settings
-The [`PRISMADB EXPORT SETTINGS`](Native-Commands#export-settings) command exports the encryption keys into a JSON file for safekeeping. If you are running the Prisma/DB proxy in a Docker container, you will then need to extract the file from the container using the `docker cp` Docker command. This settings JSON file will be needed the next time the Prisma/DB proxy is started up.
+### 5.1 Exporting encryption keys
+The [`PRISMADB EXPORT KEYS`](Native-Commands#export-keys) command exports the encryption keys into a JSON file for safekeeping. If you are running the Prisma/DB proxy in a Docker container, you will then need to extract the file from the container using the `docker cp` Docker command. This JSON file will be needed the next time the Prisma/DB proxy is started up.
 
 ### 5.2 Performance
 To improve performance when performing searches and comparison operations, it is recommended to [create indexes](CREATE-INDEX) on those columns.
@@ -55,7 +55,7 @@ Rebalancing of the OPE tree is time consuming, and will introduce downtime as th
 The [`PRISMADB ENCRYPT`](Native-Commands#encrypt) and [`DECRYPT`](Native-Commands#decrypt) commands encrypts and decrypts a column respectively. If you want to change the encryption of a column, currently the only way is to perform an `ENCRYPT`, followed by a `DECRYPT` command. This can be a time consuming process, depending on number of records. and will introduce downtime for the affected column. Therefore, this command should be scheduled during maintenance periods.
 
 ### 5.5 Changing encryption keys
-To change the encryption keys, you will need to perform a [`PRISMADB UPDATE KEYS`](Native-Commands#update-keys) command. Prisma/DB will generate a new set of keys, and re-encrypt all of the columns in the database. This is a very time consuming process, and will introduce downtime as the entire database is updated. Therefore, this command should be scheduled during maintenance periods. You will need to [export the keys](#51-exporting-settings) after the update keys command is completed to export the new set of encryption keys for safekeeping.
+To change the encryption keys, you will need to perform a [`PRISMADB UPDATE KEYS`](Native-Commands#update-keys) command. Prisma/DB will generate a new set of keys, and re-encrypt all of the columns in the database. This is a very time consuming process, and will introduce downtime as the entire database is updated. Therefore, this command should be scheduled during maintenance periods. You will need to [export the keys](#51-exporting-encryption-keys) after the update keys command is completed to export the new set of encryption keys for safekeeping.
 
 ### 5.6 Running multiple instances of Prisma/DB proxy
 Prisma/DB has partial support for running multiple instances of the proxy. The main considerations are sharing of the database schema, and the OPE tree.
