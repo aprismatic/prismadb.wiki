@@ -13,6 +13,8 @@ Depending on your database server, you would need to use the appropriate build o
 
 Sample scripts to get the Prisma/DB proxy up and running are available in our [code section](https://github.com/PrismaDB/PrismaDB/tree/master/sample-scripts), for example, [this is a script for PostgreSQL](https://github.com/PrismaDB/PrismaDB/blob/master/sample-scripts/postgres/bash/basic/run-proxy.sh). Full set of configuration options are available [here](Configuration-Options) to customize the behavior of the proxy.
 
+#### You may also use the Docker Compose and script generator available here: http://128.199.210.124/ to generate `docker-compose.yaml` files to your liking.
+
 
 ## 2. First Start
 You may now login to the Prisma/DB proxy with a [client](Supported-Clients) of your choice using any credentials that matches those in the actual database server. Do note that certain actions (e.g. `PRISMADB...` commands) can only executed by the administrative user. The administrative user is the database's root user (e.g. `sa` for SQL Server) by default, but can be changed with the [configuration options](Configuration-Options) in step 1.
