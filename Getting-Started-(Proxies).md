@@ -13,7 +13,7 @@ Depending on your database server, you would need to use the appropriate build o
 
 Sample scripts to get the Prisma/DB proxy up and running are available in our [code section](https://github.com/PrismaDB/PrismaDB/tree/master/sample-scripts), for example, [this is a script for PostgreSQL](https://github.com/PrismaDB/PrismaDB/blob/master/sample-scripts/postgres/bash/basic/run-proxy.sh). Full set of configuration options are available [here](Configuration-Options) to customize the behavior of the proxy.
 
-#### You may also use the Docker Compose and script generator available here: http://128.199.210.124/ to generate `docker-compose.yaml` files to your liking.
+#### You may also use the Docker Compose and script generator available here: https://prismadb-script-generator.azurewebsites.net/ to generate `docker-compose.yaml` files to your liking.
 
 
 ## 2. First Start
