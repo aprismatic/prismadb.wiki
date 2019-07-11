@@ -36,4 +36,5 @@
     1. [REBALANCE OPETREE](Native-Commands#rebalance-opetree)
     1. [LOAD OPETREE](Native-Commands#load-opetree)
     1. [LOAD SCHEMA](Native-Commands#load-schema)
+    1. [BYPASS](Native-Commands#bypass)
     1. [REGISTER USER](Native-Commands#register-user-mysql-only)
