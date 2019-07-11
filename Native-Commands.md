@@ -108,7 +108,7 @@ The query following this command will bypass the transformative core encryption 
 ```
 PRISMADB BYPASS query
 ```
-* `query` is any Data Definition or Data Manipulation statements.
+* `query` is any data definition or data manipulation statements.
 #### Examples
 ```
 PRISMADB BYPASS SELECT * FROM Products;
