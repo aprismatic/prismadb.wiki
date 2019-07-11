@@ -1,3 +1,11 @@
+### 12-07-2019
+Database | Version
+--- | ---
+MySQL | 0.3.5.86
+SQL Server | 0.3.5.111
+PostgreSQL | 0.3.5.45
+* [Added] `PRISMADB BYPASS` command to execute queries directly at the database.
+
 ### 03-07-2019
 Database | Version
 --- | ---
