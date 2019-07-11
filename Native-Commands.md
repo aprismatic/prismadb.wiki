@@ -103,6 +103,17 @@ PRISMADB LOAD SCHEMA
 PRISMADB LOAD SCHEMA;
 ```
 
+## BYPASS
+The query following this command will bypass the transformative core encryption module and be executed directly at the database.
+```
+PRISMADB BYPASS query
+```
+* `query` is any Data Definition or Data Manipulation statements.
+#### Examples
+```
+PRISMADB BYPASS SELECT * FROM Products;
+```
+
 ## REGISTER USER (MySQL Only)
 The specified user credentials will be stored in the proxy for authentication with both the client and server. This is required as credentials from MySQL clients are hashed.
 ```
