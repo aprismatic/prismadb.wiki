@@ -1,3 +1,13 @@
+### 24-08-2019
+Database | Version
+--- | ---
+MySQL | 0.3.5.89
+SQL Server | 0.3.5.113
+PostgreSQL | 0.3.5.48
+* [Changed] More descriptive error messages for Prisma/DB commands.
+* [Fixed] UTF8 handling for MySQL proxy.
+* [Added] `STDEV` function shorthand for standard deviation.
+
 ### 12-07-2019
 Database | Version
 --- | ---
