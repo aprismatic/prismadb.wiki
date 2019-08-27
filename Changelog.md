@@ -6,6 +6,7 @@ SQL Server | 0.3.5.113
 PostgreSQL | 0.3.5.48
 * [Changed] More descriptive error messages for Prisma/DB commands.
 * [Fixed] UTF8 handling for MySQL proxy.
+* [Fixed] `IN` condition for plaintext `WHERE` columns.
 * [Added] `STDEV` function shorthand for standard deviation.
 
 ### 12-07-2019
