@@ -1,3 +1,12 @@
+### 07-10-2019
+Database | Version
+--- | ---
+MySQL | 0.3.5.91
+SQL Server | 0.3.5.115
+PostgreSQL | 0.3.5.50
+* [Added] Support for parameterized queries for SQL Server.
+* [Added] Partial support for parameterized queries for PostgreSQL.
+
 ### 24-08-2019
 Database | Version
 --- | ---
