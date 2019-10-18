@@ -37,4 +37,5 @@
     1. [LOAD OPETREE](Native-Commands#load-opetree)
     1. [LOAD SCHEMA](Native-Commands#load-schema)
     1. [BYPASS](Native-Commands#bypass)
+    1. [REFRESH LICENSE](Native-Commands#refresh-license)
     1. [REGISTER USER](Native-Commands#register-user-mysql-only)

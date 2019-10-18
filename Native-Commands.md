@@ -52,6 +52,7 @@ PRISMADB DECRYPT column [STATUS]
 ```
 PRISMADB DECRYPT Product.Price;
 ```
+
 ## SAVE OPETREE
 The Order Preserving Encoding (OPE) tree will be saved in the database for restoration on proxy restarts.
 ```
@@ -112,6 +113,17 @@ PRISMADB BYPASS query
 #### Examples
 ```
 PRISMADB BYPASS SELECT * FROM Products;
+```
+
+## REFRESH LICENSE
+The license key will be read from the license key file and will update the license status.
+```
+PRISMADB REFRESH LICENSE
+```
+* Replace the existing license key file with an updated license before running this command.
+#### Examples
+```
+PRISMADB REFRESH LICENSE;
 ```
 
 ## REGISTER USER (MySQL Only)

@@ -1,3 +1,13 @@
+# Changelog
+
+## [0.4.0.123] - 2019-10-19
+### Added
+- Licensing module to proxies. The proxies are no longer separated into trial and full builds, all builds are now published on Docker Hub, and a license key is required to unlock full features.
+### Changed
+- Product versions are now synchronized between database products.
+
+## Old Changelog Format
+
 ### 07-10-2019
 Database | Version
 --- | ---

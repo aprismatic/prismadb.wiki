@@ -1,12 +1,8 @@
 ## Proxy Images
-#### MySQL Repository: `aprismatic.azurecr.io/prismadb-proxy-mysql`
-#### SQL Server Repository: `aprismatic.azurecr.io/prismadb-proxy-mssql`
-#### PostgreSQL Repository: `aprismatic.azurecr.io/prismadb-proxy-postgres`
-#### MySQL Repository (Trial builds): [`aprismatic/prismadb-proxy-mysql-trial`](https://hub.docker.com/r/aprismatic/prismadb-proxy-mysql-trial)
-#### SQL Server Repository (Trial builds): [`aprismatic/prismadb-proxy-mssql-trial`](https://hub.docker.com/r/aprismatic/prismadb-proxy-mssql-trial)
-#### PostgreSQL Repository (Trial builds): [`aprismatic/prismadb-proxy-postgres-trial`](https://hub.docker.com/r/aprismatic/prismadb-proxy-postgres-trial)
+#### MySQL Repository: [`aprismatic/prismadb-proxy-mysql`](https://hub.docker.com/r/aprismatic/prismadb-proxy-mysql)
+#### SQL Server Repository: [`aprismatic/prismadb-proxy-mssql`](https://hub.docker.com/r/aprismatic/prismadb-proxy-mssql)
+#### PostgreSQL Repository: [`aprismatic/prismadb-proxy-postgres`](https://hub.docker.com/r/aprismatic/prismadb-proxy-postgres)
 
-> NOTE: Trial versions of the Prisma/DB Proxy have settings import/export disabled.
 
 Tag | Description
 --- | ---
