@@ -2,7 +2,7 @@ Welcome to the Prisma/DB wiki! This wiki aims to help you understand and use Pri
 
 Supported SQL queries and commands are described in this wiki, together with its explanation and examples. Any other valid SQL queries will be executed at the actual database directly without passing through the transformative core encryption module.
 
-The current version of this wiki is compatible with **version 0.3.x.x** of Prisma/DB proxies and libraries.
+The current version of this wiki is compatible with **version 0.4.x.x** of Prisma/DB proxies and libraries.
 
 # Introduction
 Aprismatic's Prisma/DB is a secure data management and processing platform with a primary focus on data confidentiality.  Exposing rich querying capabilities, precise encryption controls and high performance, it guarantees confidentiality of stored and processed data even if the storage infrastructure is compromised.  Prisma/DB is a result of years of meticulous research done within Cyber Security Lab of Nanyang Technological University, Singapore.  Even in case of an attacker gaining full control over the data infrastructure, the data is protected by strong cryptography, and the system architecture ensures that the encryption keys never leave trusted perimeter.
