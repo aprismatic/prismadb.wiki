@@ -116,7 +116,7 @@ PRISMADB BYPASS SELECT * FROM Products;
 ```
 
 ## REFRESH LICENSE
-The license key will be read from the license key file and will update the license status.
+The license key will be read from the license key file and the license status will be updated.
 ```
 PRISMADB REFRESH LICENSE
 ```
