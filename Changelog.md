@@ -60,9 +60,9 @@ PostgreSQL | 0.3.5.42
 * [Added] Saving and loading of schema to/from database.
 <br/>https://github.com/bazzilic/PrismaDB-INTERNAL-DEV/issues/93
 * [Fixed] Improved error messages.
-<br/>https://github.com/PrismaDB/PrismaDB/issues/14
-<br/>https://github.com/PrismaDB/PrismaDB/issues/21
-<br/>https://github.com/PrismaDB/PrismaDB/issues/26
+<br/>https://github.com/aprismatic/PrismaDB/issues/14
+<br/>https://github.com/aprismatic/PrismaDB/issues/21
+<br/>https://github.com/aprismatic/PrismaDB/issues/26
 
 ### 25-06-2019
 Database | Version
@@ -81,9 +81,9 @@ MySQL | 0.3.3.75
 SQL Server | 0.3.3.102
 PostgreSQL | 0.3.3.37
 * [Fixed] Error message for duplicate column name in `CREATE TABLE`.
-<br/>https://github.com/PrismaDB/PrismaDB/issues/4
+<br/>https://github.com/aprismatic/PrismaDB/issues/4
 * [Fixed] `ALTER COLUMN` error message.
-<br/>https://github.com/PrismaDB/PrismaDB/issues/7
+<br/>https://github.com/aprismatic/PrismaDB/issues/7
 
 ### 20-06-2019
 Database | Version

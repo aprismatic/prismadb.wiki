@@ -41,4 +41,4 @@ $proxyip = docker inspect `
 Write-Host -Foreground "green" "SQL Server Proxy is at $proxyip,4000"
 ```
 
-More scripts are available here: https://github.com/PrismaDB/PrismaDB/tree/master/sample-scripts
+More scripts are available here: https://github.com/aprismatic/PrismaDB/tree/master/sample-scripts
