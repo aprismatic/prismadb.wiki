@@ -1,4 +1,4 @@
-If you would just like the simplest way to get started to try Prisma/DB, head over to our [demo instructions](https://github.com/PrismaDB/PrismaDB/blob/master/README.md)!
+If you would just like the simplest way to get started to try Prisma/DB, head over to our [demo instructions](https://github.com/aprismatic/PrismaDB/blob/master/README.md)!
 
 ## 1. Setting Up
 In any deployment, there will be 2 components, the actual database server, and the Prisma/DB proxy.
