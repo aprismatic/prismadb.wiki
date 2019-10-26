@@ -15,9 +15,6 @@ Sample scripts to get the Prisma/DB proxy up and running are available in our [c
 
 If you have a license key file, first make sure that a volume is mapped to the `/data/` directory of the container, if you are using the default path for the license key file. Place the license key file in the mapped directory before starting the proxy. The proxy should load the license key, and the banner message in the logs will reflect the license status.
 
-#### You may also use the Docker Compose and script generator available here: https://prismadb-script-generator.azurewebsites.net/ to generate `docker-compose.yaml` files to your liking.
-
-
 ## 2. First Start
 You may now login to the Prisma/DB proxy with a [client](Supported-Clients) of your choice using any credentials that matches those in the actual database server. Do note that certain actions (e.g. `PRISMADB...` commands) can only executed by the administrative user. The administrative user is the database's root user (e.g. `sa` for SQL Server) by default, but can be changed with the [configuration options](Configuration-Options) in step 1.
 
