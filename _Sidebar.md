@@ -38,4 +38,6 @@
     1. [LOAD SCHEMA](Native-Commands#load-schema)
     1. [BYPASS](Native-Commands#bypass)
     1. [REFRESH LICENSE](Native-Commands#refresh-license)
+    1. [SET LICENSE KEY](Native-Commands#set-license-key)
+    1. [CHECK LICENSE STATUS](Native-Commands#check-license-status)
     1. [REGISTER USER](Native-Commands#register-user-mysql-only)
