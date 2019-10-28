@@ -1,3 +1,7 @@
+## [0.4.0.127] - 2019-10-28
+### Changed
+- Fix loading of license key file.
+
 ## [0.4.0.126] - 2019-10-28
 ### Added
 - `PRISMADB CHECK LICENSE STATUS` command.
