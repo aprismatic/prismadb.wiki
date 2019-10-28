@@ -3,12 +3,14 @@ Native commands control the operation of the Prisma/DB proxy, and is only execut
 ## EXPORT KEYS
 The database encryption keys will be saved to the specified `file_uri`.
 ```
-PRISMADB EXPORT KEYS TO file_uri
+PRISMADB EXPORT KEYS [TO file_uri]
 ```
 * `file_uri` is a string literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
+* If the optional `[TO file_uri]` is omitted, it will be saved in the default directory and filename.
 #### Examples
 ```
-PRISMADB EXPORT KEYS TO '/home/user/keys.json';
+PRISMADB EXPORT KEYS;
+PRISMADB EXPORT KEYS TO '/data/keys.json';
 ```
 
 ## UPDATE KEYS
@@ -124,6 +126,27 @@ PRISMADB REFRESH LICENSE
 #### Examples
 ```
 PRISMADB REFRESH LICENSE;
+```
+
+## SET LICENSE KEY
+The license will be updated with the specified key.
+```
+PRISMADB SET LICENSE KEY license_key;
+```
+* `license_key` is a string literal value. For more information, refer to [Language Structure - Literal Values](Language-Structure#literal-values)
+#### Examples
+```
+PRISMADB SET LICENSE KEY 'cXdlcnR5dWlvcGxramhnZmRzYXp4Y3Zibm0=';
+```
+
+## CHECK LICENSE STATUS
+The license status will be displayed as a table.
+```
+CHECK LICENSE STATUS
+```
+#### Examples
+```
+CHECK LICENSE STATUS;
 ```
 
 ## REGISTER USER (MySQL Only)
