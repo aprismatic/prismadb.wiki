@@ -11,9 +11,14 @@ However, if you would like to use homomorphic encryption schemes such as `ADDITI
 ### 1.2 Prisma/DB Proxy
 Depending on your database server, you would need to use the appropriate build of the Prisma/DB proxy. For example, if your database is MySQL, you will use the MySQL build, and if your database is CockroachDB, you will use the PostgreSQL build. For easy deployment, Prisma/DB proxies are packaged as Docker images, with the full list [here](Docker-Images). If a license key is not applied, they will run in trial mode, with importing and exporting of encryption keys disabled.
 
-Sample scripts to get the Prisma/DB proxy up and running are available in our [code section](https://github.com/aprismatic/PrismaDB/tree/master/sample-scripts), for example, [this is a script for PostgreSQL](https://github.com/aprismatic/PrismaDB/blob/master/sample-scripts/postgres/bash/run-proxy.sh). Full set of configuration options are available [here](Configuration-Options) to customize the behavior of the proxy.
+Sample scripts to get the Prisma/DB proxy up and running are available in our [code section](https://github.com/aprismatic/PrismaDB/tree/master/sample-scripts), for example, [this is a script for PostgreSQL](https://github.com/aprismatic/PrismaDB/blob/master/sample-scripts/postgres/bash/run-proxy.sh). Full set of configuration options are available [here](Configuration-Options) to customize the behaviour of the proxy.
 
-If you have a license key file, first make sure that a volume is mapped to the `/data/` directory of the container, if you are using the default path for the license key file. Place the license key file in the mapped directory before starting the proxy. The proxy should load the license key, and the banner message in the logs will reflect the license status.
+#### 1.2.1 Loading your license key
+If you have a license, there are 2 ways that you can load the license. 
+
+The first way is to use the physical key file before starting the proxy. First make sure that a volume is mapped to the `/data/` directory of the container, if you are using the default path for the license key file. Place the license key file in the mapped directory before starting the proxy. The proxy should load the license key, and the banner message in the logs will reflect the license status.
+
+The second way is to use the [`SET LICENSE KEY`](Native-Commands#set-license-key) command. This works if the proxy is already running and you want a fast and easy way to update the license.
 
 ## 2. First Start
 You may now login to the Prisma/DB proxy with a [client](Supported-Clients) of your choice using any credentials that matches those in the actual database server. Do note that certain actions (e.g. `PRISMADB...` commands) can only executed by the administrative user. The administrative user is the database's root user (e.g. `sa` for SQL Server) by default, but can be changed with the [configuration options](Configuration-Options) in step 1.
