@@ -1,3 +1,10 @@
+## [0.4.0.125] - 2019-10-28
+### Added
+- `PRISMADB CHECK LICENSE STATUS` command.
+- `PRISMADB SET LICENSE KEY` command.
+### Changed
+- `PRISMADB EXPORT KEYS` command's keyfile path is now optional.
+
 ## [0.4.0.123] - 2019-10-19
 ### Added
 - Licensing module to proxies. The proxies are no longer separated into trial and full builds, all builds are now published on Docker Hub, and a license key is required to unlock full features.
