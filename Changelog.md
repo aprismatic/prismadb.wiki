@@ -1,4 +1,4 @@
-## [0.4.0.125] - 2019-10-28
+## [0.4.0.126] - 2019-10-28
 ### Added
 - `PRISMADB CHECK LICENSE STATUS` command.
 - `PRISMADB SET LICENSE KEY` command.
