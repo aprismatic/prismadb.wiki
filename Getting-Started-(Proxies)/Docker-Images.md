@@ -3,7 +3,6 @@
 #### SQL Server Repository: [`aprismatic/prismadb-proxy-mssql`](https://hub.docker.com/r/aprismatic/prismadb-proxy-mssql)
 #### PostgreSQL Repository: [`aprismatic/prismadb-proxy-postgres`](https://hub.docker.com/r/aprismatic/prismadb-proxy-postgres)
 
-
 Tag | Description
 --- | ---
 `latest` |  Same as `alpine`
@@ -16,6 +15,11 @@ Tag | Description
 `x.x.x.x-alpine` | Exact version of Linux Alpine build
 `x.x.x.x-win-1809` | Exact version of Windows Server 1809 build
 
+### Community Edition
+#### MySQL Repository: [`aprismatic/prismadb-proxy-mysql-ce`](https://hub.docker.com/r/aprismatic/prismadb-proxy-mysql-ce)
+#### SQL Server Repository: [`aprismatic/prismadb-proxy-mssql-ce`](https://hub.docker.com/r/aprismatic/prismadb-proxy-mssql-ce)
+#### PostgreSQL Repository: [`aprismatic/prismadb-proxy-postgres-ce`](https://hub.docker.com/r/aprismatic/prismadb-proxy-postgres-ce)
+Community edition images are identical to the standard images, with the [`CommunityEd` enviroment variable](Configuration-Options) set to `true`. These set of images makes it easier to get started with the community edition without manually setting the enviroment variable. Community edition runs in a single thread, and does not support wildcard encryption.
 
 ## Supporting Images
 ### MySQL Server Images
