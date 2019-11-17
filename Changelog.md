@@ -1,3 +1,7 @@
+## [0.4.0.129] - 2019-11-14
+### Added
+- Option to run proxy in community edition mode.
+
 ## [0.4.0.127] - 2019-10-28
 ### Changed
 - Fix loading of license key file.
