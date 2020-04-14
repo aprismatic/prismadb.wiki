@@ -1,8 +1,8 @@
 ## [0.4.4] - 2020-04-14
-### Changed
-- Changed versioning schema
 ### Added
 - Unicode support for MySQL
+### Changed
+- Changed versioning schema
 
 ## [0.4.0.129] - 2019-11-14
 ### Added
